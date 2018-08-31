@@ -29,7 +29,9 @@ Lack of proficiency in back-end programming, it is challenging for me to program
 Although comfortable with front-end development, I hope to further improve my skills as there are some aspects to front-end programming that I am not too familiar with yet. My goal is to be more involved with data analysis and converting that into useful feedback to inform project design. 
 
 #### Responsibility
-Mainly responsible for managing the team and the project to ensure that everyone is on track. In charge of conducting any relevant background research to better understand the user and how they interact with the system. Documenting and designing user and interaction flow that helps support UI design. 
+Mainly responsible for managing the team and the project to ensure that everyone is on track. In charge of conducting any relevant background research to better understand the user and how they interact with the system. Documenting and designing user and interaction flow that helps support UI design.
+
+<br/> 
 
 ### Tina Yao (Lead Developer)| [@TingYao3](https://github.com/TingYao3)
 #### Strengths
@@ -37,6 +39,8 @@ Mainly responsible for managing the team and the project to ensure that everyone
 #### Aspirations & Goals
 #### Responsibility
 Tina will mainly be responsible for leading the development process. This includes helping develop and connect the back-end and front-end functionalities, especially rigorously testing the system for major bugs.
+
+<br/> 
 
 ### Thi Phuong Hoa Pham (Florence) (UI Designer, Front-end Dev)| [@Hoapham97](https://github.com/Hoapham97)
 #### Strengths
@@ -51,6 +55,7 @@ Final goal is to further both design skills and front-end programing skills. Fur
 #### Responsibility
 Florence will be responsible for designing each screen or page that the user will be interacting with. In addition, creating a cohesive style guide and ensuring a consistent style of design. In addition, she will be also in charge of the main front-end development of the system.
 
+<br/> 
 
 ### Damian Leung (Test Lead, Back-end Dev)| [@Damian-L](https://github.com/Damian-L)
 #### Strengths
