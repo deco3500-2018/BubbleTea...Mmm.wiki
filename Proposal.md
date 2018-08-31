@@ -18,10 +18,41 @@ _Describe your domain/problem space, using work from the Domain Research to supp
 ## In the Moment Differentiation
 
 # Team 
-### Kaira Tse Tse Wong (Project Manager) | [@kaira-w](https://github.com/kaira-w)
-### Tina Yao | [@TingYao3](https://github.com/TingYao3)
-### Florence Pham | [@Hoapham97](https://github.com/Hoapham97)
-### Damian Leung | [@Damian-L](https://github.com/Damian-L)
+### Kaira Tse Tse Wong (Project Manager, UX Lead) | [@kaira-w](https://github.com/kaira-w)
+#### Strengths
+Strong organizational and documenting skills, confident with conducting user research and testing. Good at task and change management, proficient with UI design and prototyping using tools like Photoshop, Illustrator, XD and Affinity Design. Also comfortable with front-end web development. 
+
+#### Weaknesses 
+Lack of proficiency in back-end programming, it is challenging for me to program complex functions. Still has much to learn for advanced front-end development. 
+
+#### Aspirations & Goals
+Although comfortable with front-end development, I hope to further improve my skills as there are some aspects to front-end programming that I am not too familiar with yet. My goal is to be more involved with data analysis and converting that into useful feedback to inform project design. 
+
+#### Responsibility
+Mainly responsible for managing the team and the project to ensure that everyone is on track. In charge of conducting any relevant background research to better understand the user and how they interact with the system. Documenting and designing user and interaction flow that helps support UI design. 
+
+### Tina Yao (Lead Developer)| [@TingYao3](https://github.com/TingYao3)
+#### Strengths
+#### Weaknesses 
+#### Aspirations & Goals
+#### Responsibility
+Tina will mainly be responsible for leading the development process. This includes helping develop and connect the back-end and front-end functionalities, especially rigorously testing the system for major bugs.
+
+### Florence Pham (UI Designer, Front-end Dev)| [@Hoapham97](https://github.com/Hoapham97)
+#### Strengths
+#### Weaknesses 
+#### Aspirations & Goals
+#### Responsibility
+Florence will be responsible for designing each screen or page that the user will be interacting with. In addition, creating a cohesive style guide and ensuring a consistent style of design. In addition, she will be also in charge of the main front-end development of the system.
+
+
+### Damian Leung (Test Lead, Back-end Dev)| [@Damian-L](https://github.com/Damian-L)
+#### Strengths
+#### Weaknesses 
+#### Aspirations & Goals
+#### Responsibility
+Damian will be responsible for planning and preparing all the testing activities, in particular making sure that the team has the necessary resource to execute the testing activities.  As well as contributing to analysing, reviewing and assessing the functional and user requirements as a base of the testing plan. In addition, he will also be the main back-end developer, working with PHP and SQL to connect the front end to the back end database for data collection and transfer.
+
 
 # Score Analysis
 
