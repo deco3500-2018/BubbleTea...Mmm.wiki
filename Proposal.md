@@ -1,4 +1,7 @@
 Welcome to the BubbleTea...Mmm wiki!
+# Key Sections
+1. [[Project Introduction|# Project Title]]
+2. [[Team|# Team]]
 
 # Project Title
 In the Moment
