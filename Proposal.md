@@ -48,8 +48,14 @@ Florence will be responsible for designing each screen or page that the user wil
 
 ### Damian Leung (Test Lead, Back-end Dev)| [@Damian-L](https://github.com/Damian-L)
 #### Strengths
+Strong knowledge of backend database programming (in particular PHP), along with creating test cases and reviewing potential ways users can interact with the system. Proficient in UI design, UX research and front end development.   
+
 #### Weaknesses 
+Inexperienced in creating complex systems and programs. Advanced front end skills could be further developed.
+
 #### Aspirations & Goals
+Aims to further develop skills in backend programming and designing products for a potential audience. 
+
 #### Responsibility
 Damian will be responsible for planning and preparing all the testing activities, in particular making sure that the team has the necessary resource to execute the testing activities.  As well as contributing to analysing, reviewing and assessing the functional and user requirements as a base of the testing plan. In addition, he will also be the main back-end developer, working with PHP and SQL to connect the front end to the back end database for data collection and transfer.
 
