@@ -18,10 +18,10 @@ _Describe your domain/problem space, using work from the Domain Research to supp
 ## In the Moment Differentiation
 
 # Team 
-### Kaira Tse Tse Wong (Project Manager)
-### Tina Yao
-### Florence Pham
-### Damian Leung
+### Kaira Tse Tse Wong (Project Manager) | [@kaira-w](https://github.com/kaira-w)
+### Tina Yao | [@TingYao3](https://github.com/TingYao3)
+### Florence Pham | [@Hoapham97](https://github.com/Hoapham97)
+### Damian Leung | [@Damian-L](https://github.com/Damian-L)
 
 # Score Analysis
 
