@@ -3,11 +3,13 @@ Welcome to the BubbleTea...Mmm wiki!
 # Project Introduction
 
 **Concept Name**: In the Moment
+
 **Overview: ** The project addresses the theme of ‘Collective Action’ and interprets it in the context of event and activity recommendation to encourage lifestyle enrichment.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their location and selected areas of interest. It builds upon existing event recommendation models on sites such as Facebook Local and Meetup, and takes it one step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
 
 
 # Domain/Problem Space
 Collective Action
+
 _Describe your domain/problem space, using work from the Domain Research to support and illustrate your discussion._
 
 # Initial Concepts
