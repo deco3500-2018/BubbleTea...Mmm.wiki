@@ -1,20 +1,17 @@
-Welcome to the BubbleTea...Mmm wiki!
-
-# Project Introduction
-
-**Concept Name**: In the Moment
-
-**Overview:** The project addresses the theme of ‘Collective Action’ and interprets it in the context of event and activity recommendation to encourage lifestyle enrichment.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their location and selected areas of interest. It builds upon existing event recommendation models on sites such as Facebook Local and Meetup, and takes it one step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
+# 1.0 Project Introduction - _In the Moment_
+The project addresses the theme of ‘Collective Action’ and interprets it in the context of an event and activity recommendation application to encourage lifestyle enrichment in young workaholics.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their time, location and selected areas of interest. It builds upon existing event recommendation models on sites such as Eventbrite, Facebook Local and Meetup, and takes it a step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
 
 
-# Domain/Problem Space
+# 2.0 Domain/Problem Space
+
+## 2.1 Defining Collective Action
 Collective Action
 
 _Describe your domain/problem space, using work from the Domain Research to support and illustrate your discussion._
 
-# Initial Concepts
+## 2.2 Problem Space
 
-# Intended Audience (Refs to be added)
+# 3.0 Intended Audience (Refs to be added)
 The intended audience for ‘In the Moment’ are young workaholics falling into the age bracket of 20 to 35 years old. This particular age group has been identified as they are mostly technology literate and are constantly engaged with some form of mobile technology, most commonly their smartphone. A common term that has been used to describe the current population in this age group is ‘Millennials’. 
 
 According to a new study by Dr. Robinson of First Direct Bank, approximately 60% of millennials claim to be experiencing ‘quarter-life crisis’, which is essentially a mid-life crisis brought forward to when people are in their late twenties instead of their late thirties to forties. The study found that an astounding amount of these millennials, falling within the range of 25 - 35 years old, struggle to cope with personal, career and financial worries and pressures. 
@@ -30,7 +27,6 @@ For many, the self-reflection and exploration of new life paths mark the end of 
 
 With millennials, 20 - 35 is the age where they begin to have to start transitioning into an ‘adult’ role, with commitments towards a career. Research has found that millennials have a tendency to progress down the path of a workaholic, working long hours on a daily basis and not taking sufficient time off for fear that they will be replaced at work. This cycle of workaholism leads to physical and mental burnouts, which is significantly detrimental to the overall health of the individual. 
 
-
 Being a workaholic means that the individual likely won’t have spent much time on recreational or leisure activities, even if they do wish too. Workaholism arises due to a number of factors, usually because of pressures such as finance, job-related expectations or fear of becoming redundant amongst many other reasons. Although being a workaholic is not something that can be fixed overnight, or might not be ‘escapable’ in the near future for some, it is still important to note that workaholics experience a high amount of social and mental isolation, as well as emotional exhaustion. As workaholism becomes routine for an individual, it becomes increasingly hard to extricate themselves from it. 
 
 Leisure and recreational activities have been found to contribute to improved health and well-being as it is therapeutic and serves as a method of prevention, coping and transcendence. This is why it is important for workaholics to make a conscious effort to remove themselves from their work environment for short periods of time and participate in leisure or recreational activities to help them re-calibrate mentally and socially. 
@@ -41,8 +37,14 @@ This raises the problem space of ‘In the Moment’, which is offering personal
 
 <br/> 
 
-# Existing Works
-## Meetup ([Website](https://www.meetup.com/en-AU/))
+# 4.0 Design Opportunity
+## 4.1 Domain Research Papers
+### Paper 1
+### Paper 2
+### Paper 3
+
+## 4.2 Existing Works
+### Meetup ([Website](https://www.meetup.com/en-AU/))
 Meetup is a website and mobile application that provides a common platform that allows its users to schedule and be informed about group events that align with their areas of interest. The two major functions of Meetup is to help potential participants find a meetup that interests them, and allowing hosts to create meetup events. The events that are typically found on Meetup is more informal and generally non-commercial, and is usually geared towards social group activities. Meetup also has the feature of recommending events based on the interests input by the user in their profile. 
 
 Meetup has a number of downsides, which include: 
@@ -57,7 +59,7 @@ Meetup has a number of downsides, which include:
 
 4. Does not consider the user’s location when making recommendations. This means that the user has to spend additional time and effort trawling through the recommendations given simply because these recommendations are not dynamic to the user’s location. 
 
-## Eventbrite ([Website](https://www.eventbrite.com.au/)) 
+### Eventbrite ([Website](https://www.eventbrite.com.au/)) 
 Eventbrite is one of the world’s largest event platform, that aims to allow anyone to create, share, find and attend events that “fuel their passions and enrich their lives.” It is a perfect example of an existing design that tries to tries to create a match between the type of event that the user is interested in with the event currently offer near them. 
 
 In particular, Eventbrite is targeted towards two main users:
@@ -75,7 +77,7 @@ Eventbrite is commonly praised for its minimalistic and user friendly interface;
 3. Eventbrite also offers the most basic level of recommendation system where it learns from the past behaviour of users within the site. After you clicked on a particular event and goes back to the home page, the system will immediately recommend event offered by the same host of the visit you had just viewed or under similar tag. This is due to the small poor of data it can use for recommendation choices, as it isn’t linked with any social media sites and the system is unable to cope with the changing user preference and keeping up with popular trends.
 <br/>![Point 3](https://i.imgur.com/7BUZdgul.png)
 
-## Facebook Local ([View on iTunes](https://itunes.apple.com/au/app/facebook-local/id1153443320?mt=8)) 
+### Facebook Local ([View on iTunes](https://itunes.apple.com/au/app/facebook-local/id1153443320?mt=8)) 
 Facebook Local is an mobile application that takes advantage of all the data that Facebook collects about its users and their friends to recommend events as well as nearby services near them, with their slogan of _“powered by the people you know and trust.”_ This is a great example of a system that takes uses both content-based and collaboration-based recommendation system. 
 
 <br/>![FB Local](https://i.imgur.com/BmcGs0b.png)
@@ -93,7 +95,7 @@ One common critique of the Facebook Local is the missing filter for kid friendly
 Another major downside of this app reinforced by the review above is the poor notification system. Where it doesn’t consider the location where the user are at an doesn’t properly remind user at the right time to ensure they can attend the event on time.  
 
 
-## Overview
+### Overview
 | Application     | Positives     | Drawbacks |
 | :-------------: |:------------- | :----- |
 | Meetup          | - Recommendation based on user interest <br/> - Interest areas are very specific and well expressed in the tags <br/> - More on social than commercial events |  - Lack of event filters <br/> - Region-based instead of local, area range is too broad to be fully useful <br/> - Overloading user's cognitive load due to excessive choices presented <br/> - Recommendation not dynamic to user's location|
@@ -102,7 +104,9 @@ Another major downside of this app reinforced by the review above is the poor no
 
 <br/> 
 
-# Team 
+# 5.0 Plan of Work
+
+# 6.0 Team 
 ### Kaira Tse Tse Wong (Project Manager, UX Lead) | [@kaira-w](https://github.com/kaira-w)
 #### Strengths
 Strong organizational and documenting skills, confident with conducting user research and testing. Good at task and change management, proficient with UI design and prototyping using tools like Photoshop, Illustrator, XD and Affinity Design. Also comfortable with front-end web development. 
@@ -162,7 +166,7 @@ Aims to further develop skills in backend programming and designing products for
 Damian will be responsible for planning and preparing all the testing activities, in particular making sure that the team has the necessary resource to execute the testing activities.  As well as contributing to analysing, reviewing and assessing the functional and user requirements as a base of the testing plan. In addition, he will also be the main back-end developer, working with PHP and SQL to connect the front end to the back end database for data collection and transfer.
 
 
-# Score Analysis
+# 7.0 Score Analysis
 
 
 
