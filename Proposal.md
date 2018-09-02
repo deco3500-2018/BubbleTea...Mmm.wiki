@@ -34,7 +34,7 @@ Meetup has a number of downsides, which include:
 
 4. Does not consider the user’s location when making recommendations. This means that the user has to spend additional time and effort trawling through the recommendations given simply because these recommendations are not dynamic to the user’s location. 
 
-## Eventbrite
+## Eventbrite ([Website](https://www.eventbrite.com.au/)) 
 Eventbrite is one of the world’s largest event platform, that aims to allow anyone to create, share, find and attend events that “fuel their passions and enrich their lives.” It is a perfect example of an existing design that tries to tries to create a match between the type of event that the user is interested in with the event currently offer near them. 
 
 In particular, Eventbrite is targeted towards two main users:
@@ -44,13 +44,20 @@ In particular, Eventbrite is targeted towards two main users:
 Eventbrite is commonly praised for its minimalistic and user friendly interface; in particular with its simple signup and registration process. However, It is clear that main goal of eventbrite is for commercial and marketing purposes with various drawbacks such as:
 
 1. When first enter the site, the user is immediately presented with a search bar that leads user to search for particular event name or  category they are interested in. It is incredibly useful for users who have particular event in mind; however, for users who are just looking to find interesting events, it presents an overwhelming list of events near the user’s current location without any consideration of the individual preference or need.
+<br/>![Point 1](https://i.imgur.com/88P9KR5l.png)
+
 2. Additionally, it also lacks in any information on the popularity of the event or what the collective thinks of it, thus making it difficult for the individual to choose between all the choice presented for them.  This is clearly evident in the event specific page where only it only offers informative information about the event with the main goal of leading the user into clicking on the “tickets” button using its contrasting colour choices.
+<br/>![Point 2](https://i.imgur.com/iAsgdLsl.png)
+
 3. Eventbrite also offers the most basic level of recommendation system where it learns from the past behaviour of users within the site. After you clicked on a particular event and goes back to the home page, the system will immediately recommend event offered by the same host of the visit you had just viewed or under similar tag. This is due to the small poor of data it can use for recommendation choices, as it isn’t linked with any social media sites and the system is unable to cope with the changing user preference and keeping up with popular trends.
+<br/>![Point 3](https://i.imgur.com/7BUZdgul.png)
 
 ## Facebook Local ([View on iTunes](https://itunes.apple.com/au/app/facebook-local/id1153443320?mt=8)) 
-Facebook Local is an mobile application that takes advantage of all the data that Facebook collects about its users and their friends to recommend events as well as nearby services near them, with their slogan of “powered by the people you know and trust.” This is a great example of an system that takes uses both content based and collaboration based recommendation system. 
+Facebook Local is an mobile application that takes advantage of all the data that Facebook collects about its users and their friends to recommend events as well as nearby services near them, with their slogan of _“powered by the people you know and trust.”_ This is a great example of a system that takes uses both content-based and collaboration-based recommendation system. 
 
-This is because in contrast in Eventbrite, it have a large amount of data for the recommendation system to collect from and can present very personalised recommendation on events that are trending nearby base on what most of the user’s friend on facebook interested. 
+<br/>![FB Local](https://i.imgur.com/BmcGs0b.png)
+
+This is because in contrast to Eventbrite, it have a large amount of data for the recommendation system to collect from and can present very personalised recommendation on events that are trending nearby base on what most of the user’s friend on facebook interested. 
 
 On the apple app store, the app have the average rating of 3.3 stars suggesting it has potential but still comes with various drawbacks with two noteworthy reviews with the related drawbacks below: 
 
@@ -88,7 +95,7 @@ Mainly responsible for managing the team and the project to ensure that everyone
 
 <br/> 
 
-### Tina Yao (Lead Developer)| [@TingYao3](https://github.com/TingYao3)
+### Tina Yao (Lead Developer) | [@TingYao3](https://github.com/TingYao3)
 #### Strengths
 Comfortable and familiar with both front-end (HTML, CSS) and back-end web development (JS, PHP). Very strong time management skills, can make ensure that development process is properly planned and achievable based on the limited time frame given.
 
@@ -103,7 +110,7 @@ Tina will mainly be responsible for leading the development process. This includ
 
 <br/> 
 
-### Thi Phuong Hoa Pham (Florence) (UI Designer, Front-end Dev)| [@Hoapham97](https://github.com/Hoapham97)
+### Thi Phuong Hoa Pham (Florence) (UI Designer, Front-end Dev) | [@Hoapham97](https://github.com/Hoapham97)
 #### Strengths
 Comfortable with UI design and different tools for creating mockups, interfaces and design assets such as Adobe Photoshop, Illustrator, XD and After Effects. Also familiar with web front-end development.
 
@@ -118,7 +125,7 @@ Florence will be responsible for designing each screen or page that the user wil
 
 <br/> 
 
-### Damian Leung (Test Lead, Back-end Dev)| [@Damian-L](https://github.com/Damian-L)
+### Damian Leung (Test Lead, Back-end Dev) | [@Damian-L](https://github.com/Damian-L)
 #### Strengths
 Strong knowledge of backend database programming (in particular PHP), along with creating test cases and reviewing potential ways users can interact with the system. Proficient in UI design, UX research and front end development.   
 
