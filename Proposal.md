@@ -16,11 +16,55 @@ _Describe your domain/problem space, using work from the Domain Research to supp
 
 # Intended Audience
 
-# Critique of Existing Works
+<br/> 
+
+# Existing Works
+## Meetup ([Website](https://www.meetup.com/en-AU/))
+Meetup is a website and mobile application that provides a common platform that allows its users to schedule and be informed about group events that align with their areas of interest. The two major functions of Meetup is to help potential participants find a meetup that interests them, and allowing hosts to create meetup events. The events that are typically found on Meetup is more informal and generally non-commercial, and is usually geared towards social group activities. Meetup also has the feature of recommending events based on the interests input by the user in their profile. 
+
+Meetup has a number of downsides, which include: 
+1. The lack of filtering available when showing users events. The events are presented as a collective, with numbers typically ranging in the hundreds and no way to filter out events further to ease the selection process for the user. The only filters offered only serve to rearrange the events listed in different orders. 
+2. Users are not given the option of selecting more than one meetup category, making it harder for users to find events that overlap in multiple areas of interest. 
+3. Meetup is region-based and does not give users the option of finding events on a local scale. Users can only input their general location by inputting their City, meaning that users cannot find events that are near them locally nor can they sort events by distance to them.
+4. Does not consider the user’s location when making recommendations. This means that the user has to spend additional time and effort trawling through the recommendations given simply because these recommendations are not dynamic to the user’s location. 
+
 ## Eventbrite
-## Meetup
-## Facebook Local
-## In the Moment Differentiation
+Eventbrite is one of the world’s largest event platform, that aims to allow anyone to create, share, find and attend events that “fuel their passions and enrich their lives.” It is a perfect example of an existing design that tries to tries to create a match between the type of event that the user is interested in with the event currently offer near them. 
+
+In particular, Eventbrite is targeted towards two main users:
+* The host -  providing a platform to build, manage and grow their events. Providing commercial packages that allow them to sell their tickets and boost sales.
+* The individual - people who are looking for events near them, providing them the opportunity to find and buy tickets to popular event near them 
+
+Eventbrite is commonly praised for its minimalistic and user friendly interface; in particular with its simple signup and registration process. However, It is clear that main goal of eventbrite is for commercial and marketing purposes with various drawbacks such as:
+
+1. When first enter the site, the user is immediately presented with a search bar that leads user to search for particular event name or  category they are interested in. It is incredibly useful for users who have particular event in mind; however, for users who are just looking to find interesting events, it presents an overwhelming list of events near the user’s current location without any consideration of the individual preference or need.
+2. Additionally, it also lacks in any information on the popularity of the event or what the collective thinks of it, thus making it difficult for the individual to choose between all the choice presented for them.  This is clearly evident in the event specific page where only it only offers informative information about the event with the main goal of leading the user into clicking on the “tickets” button using its contrasting colour choices.
+3. Eventbrite also offers the most basic level of recommendation system where it learns from the past behaviour of users within the site. After you clicked on a particular event and goes back to the home page, the system will immediately recommend event offered by the same host of the visit you had just viewed or under similar tag. This is due to the small poor of data it can use for recommendation choices, as it isn’t linked with any social media sites and the system is unable to cope with the changing user preference and keeping up with popular trends.
+
+## Facebook Local ([View on iTunes](https://itunes.apple.com/au/app/facebook-local/id1153443320?mt=8)) 
+Facebook Local is an mobile application that takes advantage of all the data that Facebook collects about its users and their friends to recommend events as well as nearby services near them, with their slogan of “powered by the people you know and trust.” This is a great example of an system that takes uses both content based and collaboration based recommendation system. 
+
+This is because in contrast in Eventbrite, it have a large amount of data for the recommendation system to collect from and can present very personalised recommendation on events that are trending nearby base on what most of the user’s friend on facebook interested. 
+
+On the apple app store, the app have the average rating of 3.3 stars suggesting it has potential but still comes with various drawbacks with two noteworthy reviews with the related drawbacks below: 
+
+1. _“Needs a filter for whether kids are welcome at public events.”_
+
+One common critique of the Facebook Local is the missing filter for kid friendly event, as the system only recommend event that they believe the user of the phone or friends are interested in but not who they will be going with. Thus showing the lack of understanding in the user’s need and forcing the collective action without much consideration of the individual circumstances when attending these recommended events.
+
+2. _“The ability to create custom push notification reminders for when any, or when a particular event is coming up is very much needed, for instance 2, 3, 4, 5 hours notice and/or each morning before an event starts, as at the moment Facebook only reminds everyone exactly one hour before an event starts, and for most people this is just simply not enough time to actually realise the event is on, get ready, organise travel and actually get to the event on time!”_
+
+Another major downside of this app reinforced by the review above is the poor notification system. Where it doesn’t consider the location where the user are at an doesn’t properly remind user at the right time to ensure they can attend the event on time.  
+
+
+## Overview
+| Application     | Positives     | Drawbacks |
+| -------------   |:-------------:| -----:|
+| Meetup          |  |  |
+| Eventbrite      |  |  |
+| Facebook Local  |  |  |
+
+<br/> 
 
 # Team 
 ### Kaira Tse Tse Wong (Project Manager, UX Lead) | [@kaira-w](https://github.com/kaira-w)
