@@ -40,8 +40,14 @@ Mainly responsible for managing the team and the project to ensure that everyone
 
 ### Tina Yao (Lead Developer)| [@TingYao3](https://github.com/TingYao3)
 #### Strengths
+Comfortable and familiar with both front-end (HTML, CSS) and back-end web development (JS, PHP). Very strong time management skills, can make ensure that development process is properly planned and achievable based on the limited time frame given.
+
 #### Weaknesses 
+Lack of experience with native mobile application development for IOS and Android. Also weak in code optimisation that helps to improve code quality and efficiency of the program. 
+
 #### Aspirations & Goals
+Aims to further improve my user research skills by employing with a range of different observational and  experimental methodologies that helps to form a proper understanding of the user’s requirement in the context it is designed for. Furthermore, hoping to experience with a range of different investigation methods that go past the typical interview, survey and controlled laboratory testings. 
+
 #### Responsibility
 Tina will mainly be responsible for leading the development process. This includes helping develop and connect the back-end and front-end functionalities, especially rigorously testing the system for major bugs.
 
