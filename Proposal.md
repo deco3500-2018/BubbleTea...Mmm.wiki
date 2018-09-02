@@ -24,8 +24,14 @@ Meetup is a website and mobile application that provides a common platform that 
 
 Meetup has a number of downsides, which include: 
 1. The lack of filtering available when showing users events. The events are presented as a collective, with numbers typically ranging in the hundreds and no way to filter out events further to ease the selection process for the user. The only filters offered only serve to rearrange the events listed in different orders. 
+<br/>![Point 1](https://i.imgur.com/4a2GkmNl.png)
+
 2. Users are not given the option of selecting more than one meetup category, making it harder for users to find events that overlap in multiple areas of interest. 
+<br/>![Point 2](https://i.imgur.com/uVO37Wxl.png)
+
 3. Meetup is region-based and does not give users the option of finding events on a local scale. Users can only input their general location by inputting their City, meaning that users cannot find events that are near them locally nor can they sort events by distance to them.
+<br/>![Point 3](https://i.imgur.com/fq6pFERl.png)
+
 4. Does not consider the user’s location when making recommendations. This means that the user has to spend additional time and effort trawling through the recommendations given simply because these recommendations are not dynamic to the user’s location. 
 
 ## Eventbrite
