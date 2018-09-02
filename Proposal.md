@@ -14,7 +14,28 @@ _Describe your domain/problem space, using work from the Domain Research to supp
 
 # Initial Concepts
 
-# Intended Audience
+# Intended Audience (Refs to be added)
+The intended audience for ‘In the Moment’ are young workaholics falling into the age bracket of 20 to 35 years old. This particular age group has been identified as they are mostly technology literate and are constantly engaged with some form of mobile technology, most commonly their smartphone. A common term that has been used to describe the current population in this age group is ‘Millennials’. 
+
+According to a new study by Dr. Robinson of First Direct Bank, approximately 60% of millennials claim to be experiencing ‘quarter-life crisis’, which is essentially a mid-life crisis brought forward to when people are in their late twenties instead of their late thirties to forties. The study found that an astounding amount of these millennials, falling within the range of 25 - 35 years old, struggle to cope with personal, career and financial worries and pressures. 
+
+Regardless of the reasons, quarter-life crisis often spans several years and it is often a confusing and painful process for those struggling to find a way out. Quarter-life crises often happens along the trajectory of: 
+
+1. Feeling trapped by commitments (personal, work or financial)
+2. Extricating themselves from their commitments (typically work and personal as )
+3. Falling into a negative mental state, usually caused by and accompanied by stress and loneliness
+4. Self-reflection and exploring new paths
+
+For many, the self-reflection and exploration of new life paths mark the end of their quarter-life crisis as they emerge with more skills to help them cope with everyday stressors. These individuals are usually found to lead more meaningful lives and have greater satisfaction with life post quarter-life crisis. 
+
+With millennials, 20 - 35 is the age where they begin to have to start transitioning into an ‘adult’ role, with commitments towards a career. Research has found that millennials have a tendency to progress down the path of a workaholic, working long hours on a daily basis and not taking sufficient time off for fear that they will be replaced at work. This cycle of workaholism leads to physical and mental burnouts, which is significantly detrimental to the overall health of the individual. 
+
+
+Being a workaholic means that the individual likely won’t have spent much time on recreational or leisure activities, even if they do wish too. Workaholism arises due to a number of factors, usually because of pressures such as finance, job-related expectations or fear of becoming redundant amongst many other reasons. Although being a workaholic is not something that can be fixed overnight, or might not be ‘escapable’ in the near future for some, it is still important to note that workaholics experience a high amount of social and mental isolation, as well as emotional exhaustion. As workaholism becomes routine for an individual, it becomes increasingly hard to extricate themselves from it. 
+
+Leisure and recreational activities have been found to contribute to improved health and well-being as it is therapeutic and serves as a method of prevention, coping and transcendence. This is why it is important for workaholics to make a conscious effort to remove themselves from their work environment for short periods of time and participate in leisure or recreational activities to help them re-calibrate mentally and socially. 
+
+Having an improved mental and physical health makes it easier for an individual to cope with the frustrations of a quarter-life crisis and might assist them in stepping out of it earlier. Hence, participation in some form of leisure activity to provide a counter-balance to the effects of workaholism is crucial for those in the 20-35 years age group. These individuals might not have the time to organise and plan such activities, even with existing applications that offer event recommendation services. This raises the problem space of ‘In the Moment’, which is offering personalised, curated event recommendations dynamic to the individual’s time and location. 
 
 <br/> 
 
