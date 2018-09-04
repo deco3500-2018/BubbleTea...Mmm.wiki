@@ -96,6 +96,11 @@ Another major downside of this app reinforced by the review above is the poor no
 
 
 ### Overview
+In connecting the analyses above together, a number of common issues that were identified across all three of the applications were highlighted. One of the main issues is the overwhelming amount of choices presented to the user, with all three services trying to recommend as many events that matches the user’s needs. This focus on quantity not quality can lead to cognitive overload for users, making it extremely difficult to look for particular events without first having to scroll through hundreds of recommendations. 
+
+The second issue is the lack of personalisation to user’s current location, recommending events that is too far away or too late to go to. The last issue is the heavy focus on ‘social events’, forcing the collective action without much consideration of the individual. (i.e. rather than going to an event that all their friends are going to, the user might just want to spend some quality time outside by themselves) Thus this leads the chance to address these issue with “In the Moment”.
+
+
 | Application     | Positives     | Drawbacks |
 | :-------------: |:------------- | :----------------- |
 | Meetup          | - Recommendation based on user interest <br/> - Interest areas are very specific and well expressed in the tags <br/> - More on social than commercial events |  - Lack of event filters <br/> - Region-based instead of local, area range is too broad to be fully useful <br/> - Overloading user's cognitive load due to excessive choices presented <br/> - Recommendation not dynamic to user's location|
