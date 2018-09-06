@@ -1,5 +1,5 @@
-# 1.0 Project Introduction - _In the Moment_
-The project addresses the theme of ‘Collective Action’ and interprets it in the context of an event and activity recommendation application to encourage lifestyle enrichment in young workaholics.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their time, location and selected areas of interest. It builds upon existing event recommendation models on sites such as Eventbrite, Facebook Local and Meetup, and takes it a step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
+# 1.0 Project Introduction - In the Moment
+The project addresses the theme of ‘Collective Action’ in particular ‘Collective data collection’ and interprets it in the context of event and activity recommendation to encourage lifestyle enrichment.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their location and selected areas of interest. It builds upon existing event recommendation models on sites such as Facebook Local and Meetup, and takes it one step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
 
 
 # 2.0 Domain/Problem Space
@@ -11,39 +11,12 @@ _Describe your domain/problem space, using work from the Domain Research to supp
 
 ## 2.2 Problem Space
 
-# 3.0 Intended Audience (Refs to be added)
-The intended audience for ‘In the Moment’ are young workaholics falling into the age bracket of 20 to 35 years old. This particular age group has been identified as they are mostly technology literate and are constantly engaged with some form of mobile technology, most commonly their smartphone. A common term that has been used to describe the current population in this age group is ‘Millennials’. 
+# 3.0 Design Opportunity
 
-According to a new study by Dr. Robinson of First Direct Bank, approximately 60% of millennials claim to be experiencing ‘quarter-life crisis’, which is essentially a mid-life crisis brought forward to when people are in their late twenties instead of their late thirties to forties. The study found that an astounding amount of these millennials, falling within the range of 25 - 35 years old, struggle to cope with personal, career and financial worries and pressures. 
+## 3.1 Exploration of Problem Space
 
-Regardless of the reasons, quarter-life crisis often spans several years and it is often a confusing and painful process for those struggling to find a way out. Quarter-life crises often happens along the trajectory of: 
+## 3.2 Existing Designs
 
-1. Feeling trapped by commitments (personal, work or financial)
-2. Extricating themselves from their commitments (typically work and personal as )
-3. Falling into a negative mental state, usually caused by and accompanied by stress and loneliness
-4. Self-reflection and exploring new paths
-
-For many, the self-reflection and exploration of new life paths mark the end of their quarter-life crisis as they emerge with more skills to help them cope with everyday stressors. These individuals are usually found to lead more meaningful lives and have greater satisfaction with life post quarter-life crisis. 
-
-With millennials, 20 - 35 is the age where they begin to have to start transitioning into an ‘adult’ role, with commitments towards a career. Research has found that millennials have a tendency to progress down the path of a workaholic, working long hours on a daily basis and not taking sufficient time off for fear that they will be replaced at work. This cycle of workaholism leads to physical and mental burnouts, which is significantly detrimental to the overall health of the individual. 
-
-Being a workaholic means that the individual likely won’t have spent much time on recreational or leisure activities, even if they do wish too. Workaholism arises due to a number of factors, usually because of pressures such as finance, job-related expectations or fear of becoming redundant amongst many other reasons. Although being a workaholic is not something that can be fixed overnight, or might not be ‘escapable’ in the near future for some, it is still important to note that workaholics experience a high amount of social and mental isolation, as well as emotional exhaustion. As workaholism becomes routine for an individual, it becomes increasingly hard to extricate themselves from it. 
-
-Leisure and recreational activities have been found to contribute to improved health and well-being as it is therapeutic and serves as a method of prevention, coping and transcendence. This is why it is important for workaholics to make a conscious effort to remove themselves from their work environment for short periods of time and participate in leisure or recreational activities to help them re-calibrate mentally and socially. 
-
-Having an improved mental and physical health makes it easier for an individual to cope with the frustrations of a quarter-life crisis and might assist them in stepping out of it earlier. Hence, participation in some form of leisure activity to provide a counter-balance to the effects of workaholism is crucial for those in the 20-35 years age group. These individuals might not have the time to organise and plan such activities, even with existing applications that offer event recommendation services. 
-
-This raises the problem space of ‘In the Moment’, which is offering personalised, curated event recommendations dynamic to the individual’s time and location. The purpose of such personalised recommendations is to reduce the overall time involved in identifying interesting events for users who are already time-poor. By encouraging these young workaholics to engage in recreational activities, be in in groups or by themselves, it is hoped that the individual is able to lead a more balanced and enriched lifestyle that benefits their long-term mental and physical health.
-
-<br/> 
-
-# 4.0 Design Opportunity
-## 4.1 Domain Research Papers
-### Paper 1
-### Paper 2
-### Paper 3
-
-## 4.2 Existing Works
 ### Meetup ([Website](https://www.meetup.com/en-AU/))
 Meetup is a website and mobile application that provides a common platform that allows its users to schedule and be informed about group events that align with their areas of interest. The two major functions of Meetup is to help potential participants find a meetup that interests them, and allowing hosts to create meetup events. The events that are typically found on Meetup is more informal and generally non-commercial, and is usually geared towards social group activities. Meetup also has the feature of recommending events based on the interests input by the user in their profile. 
 
@@ -109,7 +82,53 @@ The second issue is the lack of personalisation to user’s current location, re
 
 <br/> 
 
+# 4.0 Project Aims
+The theme that this project aims to explore and make use of is collective action. We have chosen to focus less on the physical aspect of it but rather look at it from a data perspective.  Essentially we are looking at collective data and how it can be effectively used to influence individuals for personal benefit rather than commercial gain. In this project, it is a key focus to explore how collective data can be integrated into a social mobile application system to encourage lifestyle enrichment for workaholics through a personalised recommendation system. 
+
+It is a project aim to have the application be able to collect the information of other users through a background data-scraping task, and use this collective data to recommend individuals places to go to or activities (group or solo) that might interest the individual. Users will be able to know of the collated activities in their current area, based on the past history of exploration by other individuals. 
+
+The form of the solution, titled ‘In the Moment’, will be a progressive web application that users can use on both web and mobile interfaces. It differs from existing solutions such as Eventbrite, Facebook Local and Meetup as it provides dynamic, personalised recommendations to users based on their location on a local scale. ‘In the Moment’ removes the feature for users to create or host events as existing solutions already have that feature very well implemented. To retrieve event lists, data scraping will be performed - the proposed solution is designed to make use of existing data in this manner. 
+
+Another key difference between the proposed solution and existing solutions is that ‘In the Moment’ considers user’s interests and automates filtering by cross-comparing events to select events that have the most overlap with a number of the user’s interest areas. This replaces the event selection process that users have to go through on other applications. 
+
+Also, instead of showing all events that fall under the user’s interest the way Eventbrite and Meetup does, ‘In the Moment’ aims to provide curated recommendations for a select few events. A combination of collaborative and content-based filtering is used to address the limitation of both filtering methods. The purpose is so that for time-poor users, they can significantly reduce time spent on the filtering process and also spend minimal time selecting an event that suits their interests. 
+
+A key feature of the recommendable activities is that apart from group social events, it also includes ‘solo’ activities that users can go to should they wish to spend quality time by themselves. This was designed with the characteristics and lifestyle habits of workaholics in mind and supported by research that explored the positive effects on leisure activities to prevent mental and physical burn-out in individuals. 
+
+An example scenario of how the ‘solo activity’ recommendation works in a context of use is as follows: 
+
+In the event of finding events for a user who wishes to have some time off by themselves to do an activity that falls in their comfort areas but is not sure of what they want to do just yet, they can refer to ‘In the Moment’ to show them a list of potential activities that might suit their tastes. 
+
+How this works is that the user might have previously input into the app that they like ‘books’, ‘coffeeshops’, ‘quiet areas’ and ‘cozy ambience’ and the app will dip into the collective data to cross reference these terms against what establishments exist in a 1km radius to the user’s current location. The key here is that the app performs data scraping from trends that matches the user’s interest and personality, and does not only focus on what is popular in the collective. 
+
+If the app finds that 500m away, there is a coffee shop that is known for consistently serving great coffee and that it is currently in a ‘quiet period’, then the app might notify the user with a message such as: 
+
+`‘Hey, so we know you enjoy reading books, coffeeshops and cozy ambience! Did you know that there’s a great little coffee shop just around the corner that has really good coffee and is pretty quiet at this time? Sounds like a great place to check out with a book in hand!’`
+
+Should the user wish to, they can then get directions that show them where the coffee shop is located or if they don’t want this activity, they can reject the recommendation and the app will show them another activity recommendation.
+
+## 4.1 Intended Audience
+The intended audience for ‘In the Moment’ are workaholics. This particular user group has been identified as they are a very much time-poor group. These individuals spend long time periods working, leaving them with minimal time for leisure and recreational activities in their lives. 
+
+Being a workaholic means that the individual likely won’t have spent much time on recreational or leisure activities, even if they do wish too. Workaholism arises due to a number of factors, usually because of pressures such as finance, job-related expectations or fear of becoming redundant amongst many other reasons. Although being a workaholic is not something that can be fixed overnight, or might not be ‘escapable’ in the near future for some, it is still important to note that workaholics experience a high amount of social and mental isolation, as well as emotional exhaustion. As workaholism becomes routine for an individual, it becomes increasingly hard to extricate themselves from it. This cycle of workaholism leads to physical and mental burnouts, which is significantly detrimental to the overall health of the individual (Carmichael, 2016). 
+
+Leisure and recreational activities have been found to contribute to improved health and well-being as it is therapeutic and serves as a method of prevention, coping and transcendence (Caldwell, 2005). This is why it is important for workaholics to make a conscious effort to remove themselves from their work environment for short periods of time and participate in leisure or recreational activities to help them re-calibrate mentally and socially. 
+
+Having an improved mental and physical health makes it easier for an individual to cope with the mental frustrations of being a workaholic. Hence, participation in some form of leisure activity to provide a counter-balance to the effects of workaholism is crucial for workaholics (Goodman, Geiger & Wolf, 2016). These individuals might not have the time to organise and plan such activities, even with existing applications that offer event recommendation services. 
+
+This raises the problem space of ‘In the Moment’, which is offering personalised, curated event recommendations dynamic to the individual’s time and location. The purpose of such personalised recommendations is to reduce the overall time involved in identifying interesting events for users who are already time-poor. By encouraging workaholics to engage in recreational activities, be in in groups or by themselves, it is hoped that the individual is able to lead a more balanced and enriched lifestyle that benefits their long-term mental and physical health.
+
+<br/> 
+
 # 5.0 Plan of Work
+
+### Initial Requirements and Design
+
+### Prototype and Evaluation
+
+### Iteration and Evaluation
+
+### Final Prototype
 
 # 6.0 Team 
 ### Kaira Tse Tse Wong (Project Manager, UX Lead) | [@kaira-w](https://github.com/kaira-w)
@@ -172,6 +191,8 @@ Damian will be responsible for planning and preparing all the testing activities
 
 
 # 7.0 Score Analysis
+
+# 8.0 References
 
 
 
