@@ -210,7 +210,17 @@ Tina will mainly be responsible for leading the development process. This includ
 <br/> 
 
 ### Thi Phuong Hoa Pham (Florence) (UI Designer, Front-end Dev) | [@Hoapham97](https://github.com/Hoapham97)
+#### Strengths
+Comfortable with UI design and different tools for creating mockups, interfaces and design assets such as Adobe Photoshop, Illustrator, XD and After Effects. Also familiar with web front-end development.
 
+#### Weaknesses
+Back-end programming and complex functionality to create high fidelity prototype.
+
+#### Aspirations & Goals
+The final goal is to further both design skills and front-end programming skills. Furthermore, aims to achieve more knowledge and be familiar with back-end programming.
+
+#### Responsibility
+Florence will be responsible for designing each screen or page that the user will be interacting with. In addition, creating a cohesive style guide and ensuring a consistent style of design. In addition, she will be also in charge of the main front-end development of the system.
 
 <br/> 
 
