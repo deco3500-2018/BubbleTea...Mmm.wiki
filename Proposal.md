@@ -1,21 +1,36 @@
 # 1.0 Project Introduction - In the Moment
-The project addresses the theme of ‘Collective Action’ in particular ‘Collective data collection’ and interprets it in the context of event and activity recommendation to encourage lifestyle enrichment.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their location and selected areas of interest. It builds upon existing event recommendation models on sites such as Facebook Local and Meetup, and takes it one step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
+The project addresses the theme of ‘Collective Action’ in particular ‘collective data collection’ and interprets it in the context of event and activity recommendation to encourage lifestyle enrichment.  ‘In the Moment’ is a mobile application that uses collective data to drive personalised event and activity recommendations for individuals based on their location and selected areas of interest. It builds upon existing event recommendation models on sites such as Facebook Local and Meetup, and takes it one step further in using collective data to curate a selection of activities to the user. It primarily focuses on collecting user data to inform recommendation choices, and supplements the recommendation-generation process with web-scraping technology. 
 
 
 # 2.0 Domain/Problem Space
 
-## 2.1 Defining Collective Action
-Collective Action
+## 2.1 Defining Collective Action (Data Focus)
+**Definition:** Collective action occurs when a number of people work together to achieve some common objective. (Dowding, n.d.)
 
-_Describe your domain/problem space, using work from the Domain Research to support and illustrate your discussion._
+A major problem that often limits collective action is the fact that individual within the group may have individual interest and may conflict against the shared/ common objective. Furthermore, the result of the collective action is equally shared amongst everyone; however the cost of achieve that goal falls on individual performing it. Which can lead to free-riding and unequal contribution. (PITT, DIACONESCU, & BOLLIER, 2014) The main cause of this issue is because of pluralistic ignorance, where “people do not know what each other thinks. They are unaware how many other people would want to do what they want to do, and not knowing this, they are unwilling to act alone. However, if this information was known, they could all pre-agree to act together to make their collective aim a reality.” (How the internet can overcome the collective action problem: conditional commitment designs on Pledgebank, Kickstarter, and The Point/Groupon websites, 2015)
+
+However, due to the connective nature of internet, it provides the opportunity to break free of this barrier as it provides a platform to normalised data/ information sharing. People can equally contribute no matter where they are as long as they are connected to the internet. This can be seen in the increase in the growth of collective action taking place on internet platform with more than one billion active users on facebook. (Number of monthly active Facebook users worldwide as of 2nd quarter 2018 (in millions), 2018) In addition to helping the increase of direct collective action, internet also holds enormous individual digital footprint in different sites and highlight the potential to capture and uses these in the form of ‘big data’  through collective data collection.  
+
+**Collective Data Collection:** obtaining data first from an individual and then the data are later aggregated or manipulated into a representation of the collaboration as a whole. (What is Collective Data Collection, n.d.)
+
+Therefore, collective data collection presents the space to take advantage of the ‘big data’ and use it to indirectly “encourage and promote social incentives for orchestrated, synchronized or coordinated collective action.” (PITT, DIACONESCU, & BOLLIER, 2014)
 
 ## 2.2 Problem Space
-
+One the other hand, one of the most controversial issue regarding to collective data/ ‘big data’ collection is data misuse. One clear example is the 2018 Facebook data leak, where a report by the The Guardian revealed that more than 50 million facebook profile had been harvested by the company called  Cambridge Analytica. (Nicholls, 2018) The company built an app called "thisisyourdigitallife" contained a simple personality quiz for Facebook users that collected information of quiz users as well as their friends without their consent. Then the data was given to the CA, which was used to target them with highly personalised political advertisement. Thus drawing from this example, this leads to our problem space of **how can the collective data be collected and used for the benefit of the users than commercial or political use?** 
+
 # 3.0 Design Opportunity
 
 ## 3.1 Exploration of Problem Space
+Currently, the most common form of technology that tries to take advantage of collective data is a recommendation system. The main goal behind a recommendation system is to filter and allocate, personalised data to avoid being overwhelmed by information. Recommendation systems has been implemented within a variety of applications and the most common use is within the online shopping system. It has become extremely important for ecommerce site to providing relevant recommendation on products that the user might be interested in order to attract and retain customers. A journal article written by University professional in the field of computer science at Nigeria had broken down two common approach and their drawbacks in using these systems: 
 
-Continuing on, an article by University professor from UK, Keeble and Macredie further explored into how to achieve personalised recommendation. They worked together and conducted a research about personalisation in technology to give recommendation for individual users. They have conducted research on six “software agents”- which are the engines behind learning about individual users ‘ behaviour.  
+| Approach      | Drawbacks      |
+|:------------- | :------------- |
+| **Collaborative filtering** <br/> The most common approach is recommending items or information, based on other users’ with similar tastes and uses their (collective) opinion on the individual recommendation.| **Cold-start** - not having enough information of new users. <br/> **Sparsity** - limited history pattern to compute similar users which lead to poor, inappropriate recommendation. <br/> **Scalability** - unable to deal with increasing information and users (i.e. identifying new trends)|
+| **Content-based filtering** <br/> This focuses on matching items or information based on the user characteristics. It focuses solely on personal information and disregarding the collective’s opinions.| **Limited content analysis** - limited data to use for new users or users with minimal recorded activities. <br/> **Over Specialisation** - recommending items that users are already familiar with. <br/> **Sparsity** - similarly, limited data pattern could also result in poor or over specialised recommendation |
+
+(Jain, Grover, Thakur, & Choudhary , 2015)
+
+Continuing on, an article by University professor from UK, Keeble and Macredie further explored into how to achieve personalised recommendation. They worked together and conducted a research about personalisation in technology to give recommendation for individual users. They have conducted research on six “software agents”- which are the engines behind learning about individual users' behaviour.  
 
 One of the main focuses is interface agents, which are normally embedded in different website technology or mobile application. This kind of interface is created to provide a tool to for researchers and developers to learn and collect data about individual users’ behaviour with technology. There are four main ways technology is supported to learn about a specific user:
 
@@ -231,6 +246,25 @@ The concept is effective from a system-to-user perspective but not effective at 
 
 
 # 8.0 References
+Caldwell, L. (2005). Leisure and health: why is leisure therapeutic?. British Journal Of Guidance & Counselling, 33(1), 7-26. doi: 10.1080/03069880412331335939
 
+Carmichael, S. (2016). Millennials Are Actually Workaholics, According to Research. Retrieved from https://hbr.org/2016/08/millennials-are-actually-workaholics-according-to-research
 
+Dowding, K. (n.d.). Collective action problem. Retrieved from britannica: https://www.britannica.com/topic/collective-action-problem-1917157
 
+Goodman, W., Geiger, A., & Wolf, J. (2016). Leisure activities are linked to mental health benefits by   providing time structure: comparing employed, unemployed and homemakers. Journal Of Epidemiology And Community Health, 71(1), 4-11. doi: 10.1136/jech-2016-207260
+
+How the internet can overcome the collective action problem: conditional commitment designs on Pledgebank, Kickstarter, and The Point/Groupon websites. (2015, November 22). Retrieved from Taylor & Francis Online: https://www.tandfonline.com/doi/abs/10.1080/1369118X.2015.1109696
+
+Jain, S., Grover, A., Thakur, P. S., & Choudhary , S. K. (2015). Trends, Problems And Solutions of Recommender System . International Conference on Computing, Communication and Automation (ICCCA2015), 995.
+
+Keeble, R., & Macredie, J. (1998). Software agents and issues in personalisation: Technology to accommodate individual users. Personal Technologies, 2(3), 131-140. Doi: 10.1007/BF01321171
+
+Nicholls, S. (2018, April 4). The Facebook data leak: What happened and what’s next. Retrieved from euronews: http://www.euronews.com/2018/04/09/the-facebook-data-leak-what-happened-and-what-s-next
+Number of monthly active Facebook users worldwide as of 2nd quarter 2018 (in millions). (2018). Retrieved from statista: https://www.statista.com/statistics/264810/number-of-monthly-active-facebook-users-worldwide/
+
+PITT, J., DIACONESCU, A., & BOLLIER, D. (2014). Technology for Collective Action. IEEE TECHNOLOGY AND SOCIETY MAGAZINE, 32. Retrieved from https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6901326
+
+What is Collective Data Collection. (n.d.). Retrieved from IGI Global: https://www.igi-global.com/dictionary/collective-data-collection/4475
+
+Zilca, R. (2016). Why Your Late Twenties Is the Worst Time of Your Life. Retrieved from https://hbr.org/2016/03/why-your-late-twenties-is-the-worst-time-of-your-life
