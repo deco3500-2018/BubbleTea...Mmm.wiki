@@ -15,63 +15,81 @@ _Describe your domain/problem space, using work from the Domain Research to supp
 
 ## 3.1 Exploration of Problem Space
 
+Continuing on, an article by University professor from UK, Keeble and Macredie further explored into how to achieve personalised recommendation. They worked together and conducted a research about personalisation in technology to give recommendation for individual users. They have conducted research on six “software agents”- which are the engines behind learning about individual users ‘ behaviour.  
+
+One of the main focuses is interface agents, which are normally embedded in different website technology or mobile application. This kind of interface is created to provide a tool to for researchers and developers to learn and collect data about individual users’ behaviour with technology. There are four main ways technology is supported to learn about a specific user:
+
+1. Imitating user’s behaviour to recall their actions when they are interacting with technology.
+2. Collecting positive and negative feedback from users to identify the key points and key issues that either promote the projects or ruin the projects. 
+3. Getting specific instruction from users. In different projects or software development process, there are some specific sites where users can give their input on their desired features for that particular website. 
+4. Learning from other agents and seeking advice from there. 
+
+Reactive agents are another crucial points in this articles where it focuses on “work without modelling the external world and instead operate on a reasonably simplistic stimulus-response principle, situated in some kind of environment“ (Keeble & Macredie, 1998). There are various types of reactive agents; however, there is one common factor existing in those types of reactive agents. Reactive agents are made up from different smaller “modules”, where it is specifically studying a small part of individual users’ behaviour. These modules are then connected with an external environment to adapt and change depends on the environment. Reactive agents are efficient in many cases as it is defined as a “cheap” agent. Reactive agents are fast and inexpensive in terms of development and cost. However, due to the lack of existing design methodologies and resources, it makes the development process harder and not accessible to everyone.
+
+Keeble & Macredie have compared all six agents and have found a common factor in those software agents (1998). They are all developed and deployed in an isolation environment and it cannot be used and implemented cross-agents development. Personalisation has also existed in software development, but there is still not an existing project that takes the advantages of existing studies up to it full potential.  
+
+On the other hand, drawing from theme gathered from the domain research, one specific issues stands out amongst all, which is the idea of “healthy living.” With the increasing dependence on technology, it often leads to a decrease in physical and social activities.
+
+[W02P07](https://padlet-uploads.storage.googleapis.com/302648215/63e4bc7795f8950a4719e5648ed628b3/W02P07_Domain_Research_Final.pdf) in particular, focused their domain research on “the effects of social isolation on elderly people living alone and why it negatively impacts them”. One of their literature review by researchers from Sweden focused on investigating “the impact of of the social network, leisure activity and non-physical activity on cognition and dementia.” The paper highlighted that people who participate in physical or social activities lives longer than people who doesn’t, thus showing the importance of healthy living. Connecting to the main theme of “collective action,” this presents a design opportunity to combine both issues into the idea of using collective data to promoting healthy living, in particular social and physical activities. 
+
+
 ## 3.2 Existing Designs
 
 ### Meetup ([Website](https://www.meetup.com/en-AU/))
-Meetup is a website and mobile application that provides a common platform that allows its users to schedule and be informed about group events that align with their areas of interest. The two major functions of Meetup is to help potential participants find a meetup that interests them, and allowing hosts to create meetup events. The events that are typically found on Meetup is more informal and generally non-commercial, and is usually geared towards social group activities. Meetup also has the feature of recommending events based on the interests input by the user in their profile. 
+Meetup is a website and mobile application that provides a common platform that allows users to schedule and be informed about group events that align with their areas of interest. The two major functions of Meetup is to help potential participants find a meetup that interests them, and allowing hosts to create meetup events. The events that are typically found on Meetup is more informal, non-commercial, and is usually geared towards social group activities. Meetup also has the feature of recommending events based on the interests input by the user in their profile. 
 
 Meetup has a number of downsides, which include: 
-1. The lack of filtering available when showing users events. The events are presented as a collective, with numbers typically ranging in the hundreds and no way to filter out events further to ease the selection process for the user. The only filters offered only serve to rearrange the events listed in different orders. 
+1. The lack of filtering available when showing users events. The events are presented as a collective group, with numbers typically ranging in the hundreds and no way to filter out events further to ease the selection process for the user. The only filters offered only serve to rearrange the events listed in different orders. 
 <br/>![Point 1](https://i.imgur.com/4a2GkmNl.png)
 
 2. Users are not given the option of selecting more than one meetup category, making it harder for users to find events that overlap in multiple areas of interest. 
 <br/>![Point 2](https://i.imgur.com/uVO37Wxl.png)
 
-3. Meetup is region-based and does not give users the option of finding events on a local scale. Users can only input their general location by inputting their City, meaning that users cannot find events that are near them locally nor can they sort events by distance to them.
+3. Meetup is region-based and does not give users the option of finding events on a local scale. Users can only input their general location by inputting their City, meaning that users cannot find events that are near them locally nor can they sort events by distance.
 <br/>![Point 3](https://i.imgur.com/fq6pFERl.png)
 
-4. Does not consider the user’s location when making recommendations. This means that the user has to spend additional time and effort trawling through the recommendations given simply because these recommendations are not dynamic to the user’s location. 
+4. It also does not consider the user’s location when making recommendations. This means that the user has to spend additional time and effort trawling through the recommendations given simply because these recommendations are not dynamic to their location. 
 
 ### Eventbrite ([Website](https://www.eventbrite.com.au/)) 
-Eventbrite is one of the world’s largest event platform, that aims to allow anyone to create, share, find and attend events that “fuel their passions and enrich their lives.” It is a perfect example of an existing design that tries to tries to create a match between the type of event that the user is interested in with the event currently offer near them. 
+Eventbrite is one of the world’s largest event platform, that aims to allow anyone to create, share, find and attend events that “fuel their passions and enrich their lives.” It is a perfect example of an existing design that creates a match between the type of event that the user is interested in with the event currently offer near them. 
 
 In particular, Eventbrite is targeted towards two main users:
 * The host -  providing a platform to build, manage and grow their events. Providing commercial packages that allow them to sell their tickets and boost sales.
-* The individual - people who are looking for events near them, providing them the opportunity to find and buy tickets to popular event near them 
+* The individual - people who are looking for events near them, providing them the opportunity to find and buy tickets to popular events. 
 
-Eventbrite is commonly praised for its minimalistic and user friendly interface; in particular with its simple signup and registration process. However, It is clear that main goal of eventbrite is for commercial and marketing purposes with various drawbacks such as:
+Eventbrite is commonly praised for its minimalistic and user friendly interface; in particular with its simple signup and registration process. However, It is clear that main goal of Eventbrite is for commercial and marketing purposes with various drawbacks such as:
 
-1. When first enter the site, the user is immediately presented with a search bar that leads user to search for particular event name or  category they are interested in. It is incredibly useful for users who have particular event in mind; however, for users who are just looking to find interesting events, it presents an overwhelming list of events near the user’s current location without any consideration of the individual preference or need.
+1. When entering the site, the user is immediately presented with a search bar that leads the user to search for particular event name or category they are interested in. It is incredibly useful for users who have particular event in mind; however, for users who are just looking to find interesting events, it presents an overwhelming list of events near the user’s current location without consideration of the preference or need.
 <br/>![Point 1](https://i.imgur.com/88P9KR5l.png)
 
-2. Additionally, it also lacks in any information on the popularity of the event or what the collective thinks of it, thus making it difficult for the individual to choose between all the choice presented for them.  This is clearly evident in the event specific page where only it only offers informative information about the event with the main goal of leading the user into clicking on the “tickets” button using its contrasting colour choices.
+2. Additionally, it also lacks in any information on the popularity of the event or what the collective community thinks of it, making it difficult for the individual to choose between all the choice presented to them.  This is clearly evident in the event specific page where only it only offers informative information about the event with the main goal of leading the user into clicking on the “tickets” button using its contrasting colour choices.
 <br/>![Point 2](https://i.imgur.com/iAsgdLsl.png)
 
-3. Eventbrite also offers the most basic level of recommendation system where it learns from the past behaviour of users within the site. After you clicked on a particular event and goes back to the home page, the system will immediately recommend event offered by the same host of the visit you had just viewed or under similar tag. This is due to the small poor of data it can use for recommendation choices, as it isn’t linked with any social media sites and the system is unable to cope with the changing user preference and keeping up with popular trends.
+3. Eventbrite also offers the most basic level of recommendation system where it learns from the past behaviour of users within the site. After you clicked on a particular event and goes back to the home page, the system will immediately recommend event offered by the same host of the visit you had just viewed or under a similar tag. This is due to the small pool of data as it isn’t linked with any social media sites and the system cannot make any other recommendation choice. 
 <br/>![Point 3](https://i.imgur.com/7BUZdgul.png)
 
 ### Facebook Local ([View on iTunes](https://itunes.apple.com/au/app/facebook-local/id1153443320?mt=8)) 
-Facebook Local is an mobile application that takes advantage of all the data that Facebook collects about its users and their friends to recommend events as well as nearby services near them, with their slogan of _“powered by the people you know and trust.”_ This is a great example of a system that takes uses both content-based and collaboration-based recommendation system. 
+Facebook Local is an mobile application that takes advantage of all the data that Facebook collects about its users and their friends to recommend events as well as nearby services near them, with their slogan of _“powered by the people you know and trust.”_ This is a great example of an system that takes uses both content based and collaboration based recommendation system.  
 
 <br/>![FB Local](https://i.imgur.com/BmcGs0b.png)
 
-This is because in contrast to Eventbrite, it have a large amount of data for the recommendation system to collect from and can present very personalised recommendation on events that are trending nearby base on what most of the user’s friend on facebook interested. 
+This is because in contrast in Eventbrite, it have a large amount of data for the recommendation system to collect from and can present very personalised recommendation on events that are trending nearby and base on what most of the user’s friend on Facebook interested. 
 
-On the apple app store, the app have the average rating of 3.3 stars suggesting it has potential but still comes with various drawbacks with two noteworthy reviews with the related drawbacks below: 
+On the apple app store, the app have the average rating of 3.3 stars suggesting it has potential but still comes with various drawbacks with two noteworthy reviews with the related drawbacks below:  
 
 1. _“Needs a filter for whether kids are welcome at public events.”_
 
-One common critique of the Facebook Local is the missing filter for kid friendly event, as the system only recommend event that they believe the user of the phone or friends are interested in but not who they will be going with. Thus showing the lack of understanding in the user’s need and forcing the collective action without much consideration of the individual circumstances when attending these recommended events.
+One common critique of the Facebook Local is the missing filter for kid friendly events. The system only recommend events the user or friends are interested in, but not who they will be going with. This shows Facebook not being used to the full potential and creates a lack of understanding in the user’s need. This forces collective action without much consideration of the individual circumstances when attending these recommended events.
 
 2. _“The ability to create custom push notification reminders for when any, or when a particular event is coming up is very much needed, for instance 2, 3, 4, 5 hours notice and/or each morning before an event starts, as at the moment Facebook only reminds everyone exactly one hour before an event starts, and for most people this is just simply not enough time to actually realise the event is on, get ready, organise travel and actually get to the event on time!”_
 
-Another major downside of this app reinforced by the review above is the poor notification system. Where it doesn’t consider the location where the user are at an doesn’t properly remind user at the right time to ensure they can attend the event on time.  
+Another major downside of this app reinforced by the review above is the poor notification system, where it doesn’t consider the current location of the user. Facebook Local does not provide enough time for the user to prepare for the event, thus causing frustration.   
 
 
 ### Overview
-In connecting the analyses above together, a number of common issues that were identified across all three of the applications were highlighted. One of the main issues is the overwhelming amount of choices presented to the user, with all three services trying to recommend as many events that matches the user’s needs. This focus on quantity not quality can lead to cognitive overload for users, making it extremely difficult to look for particular events without first having to scroll through hundreds of recommendations. 
+In connecting the analyses above together, a number of common issues that were identified across all three of the applications were highlighted. One of the main issues is the overwhelming amount of choices presented to the user, with all three services trying to recommend as many events that matches the user’s needs. This focus on quantity not quality, can lead to cognitive overload for users, making it extremely difficult to look for particular events without first having to scroll through hundreds of recommendations. 
 
-The second issue is the lack of personalisation to user’s current location, recommending events that is too far away or too late to go to. The last issue is the heavy focus on ‘social events’, forcing the collective action without much consideration of the individual. (i.e. rather than going to an event that all their friends are going to, the user might just want to spend some quality time outside by themselves) Thus this leads the chance to address these issue with “In the Moment”.
+The second issue is the lack of personalisation to user’s current location, recommending events that are too far away or too late attend. The final issue is the heavy focus on ‘social events’, forcing the collective action without much consideration of the individual. (i.e. rather than going to an event that all their friends are going to, the user might just want to spend some quality time outside by themselves) Thus this leads the chance to address these issue with our app.
 
 
 | Application     | Positives     | Drawbacks |
@@ -85,13 +103,19 @@ The second issue is the lack of personalisation to user’s current location, re
 # 4.0 Project Aims
 The theme that this project aims to explore and make use of is collective action. We have chosen to focus less on the physical aspect of it but rather look at it from a data perspective.  Essentially we are looking at collective data and how it can be effectively used to influence individuals for personal benefit rather than commercial gain. In this project, it is a key focus to explore how collective data can be integrated into a social mobile application system to encourage lifestyle enrichment for workaholics through a personalised recommendation system. 
 
-It is a project aim to have the application be able to collect the information of other users through a background data-scraping task, and use this collective data to recommend individuals places to go to or activities (group or solo) that might interest the individual. Users will be able to know of the collated activities in their current area, based on the past history of exploration by other individuals. 
+The project aim is to have the application be able to collect the information of other users through a background data-scraping task, and use this collective data to recommend places to go to or activities (group or solo) that might interest the individual. The scraped data could be: the amount of people that have ‘checked-in’ to the event, number of people attending or the high ratings/review of the event. Users will be able to know of the collated activities in their current area, based on the past history of exploration by others. The two main data areas that we are looking at scraping are: 
 
-The form of the solution, titled ‘In the Moment’, will be a progressive web application that users can use on both web and mobile interfaces. It differs from existing solutions such as Eventbrite, Facebook Local and Meetup as it provides dynamic, personalised recommendations to users based on their location on a local scale. ‘In the Moment’ removes the feature for users to create or host events as existing solutions already have that feature very well implemented. To retrieve event lists, data scraping will be performed - the proposed solution is designed to make use of existing data in this manner. 
+1. **User related** → collecting personal information about the user such as their interest areas, and tracking their in-app behaviour (e.g. pages they visit more often, or which interest areas they tend to favor browsing first). Collective user data is also part of this data stream, meaning that the interest areas and in-app user behaviours will be considered as the collective community. This collective user data will be used to inform parts of the event selection process that event-based data scraping is unable to provide sufficient data for. 
+
+2. **Event related** → event-based data scraping follows two paths: 
+   * Scraping based on collective user data → used to scrape data for events that many users have been known to participate in. Effective for identifying trends/new popular events. This is useful when coming up with ‘new’ recommendations for users for out-of-the-box recommendations.
+   * Unbiased data scraping → not influenced by any external factors. This is just compiling a list of what events exist, to form a base data pool that can be drawn from. 
+
+The form of the solution, titled ‘In the Moment’, will be a progressive web application that users can use on both web and mobile interfaces. It differs from existing solutions such as Eventbrite, Facebook Local and Meetup as it provides dynamic, personalised recommendations to users based on their location on a local scale. ‘In the Moment’ removes the feature for users to create or host events as existing solutions already have that feature very well implemented. To retrieve event lists, event-based data scraping will be performed to compile a pool of events advertised on the various event platforms. 
 
 Another key difference between the proposed solution and existing solutions is that ‘In the Moment’ considers user’s interests and automates filtering by cross-comparing events to select events that have the most overlap with a number of the user’s interest areas. This replaces the event selection process that users have to go through on other applications. 
 
-Also, instead of showing all events that fall under the user’s interest the way Eventbrite and Meetup does, ‘In the Moment’ aims to provide curated recommendations for a select few events. A combination of collaborative and content-based filtering is used to address the limitation of both filtering methods. The purpose is so that for time-poor users, they can significantly reduce time spent on the filtering process and also spend minimal time selecting an event that suits their interests. 
+Also, instead of showing all events that fall under the user’s interest the way Eventbrite and Meetup does, ‘In the Moment’ aims to provide curated recommendations for a select few events. A combination of collaborative (data-scraping from existing event sites for popular social events and popular travel sites for high rating activities) and content-based filtering (collecting user’s interest at the start and learn from their behaviours within the app) is used to address the limitation of both filtering methods. The purpose is so that for time-poor users, they can significantly reduce time spent on the filtering process and also spend minimal time selecting an event that suits their interests. 
 
 A key feature of the recommendable activities is that apart from group social events, it also includes ‘solo’ activities that users can go to should they wish to spend quality time by themselves. This was designed with the characteristics and lifestyle habits of workaholics in mind and supported by research that explored the positive effects on leisure activities to prevent mental and physical burn-out in individuals. 
 
@@ -99,9 +123,9 @@ An example scenario of how the ‘solo activity’ recommendation works in a con
 
 In the event of finding events for a user who wishes to have some time off by themselves to do an activity that falls in their comfort areas but is not sure of what they want to do just yet, they can refer to ‘In the Moment’ to show them a list of potential activities that might suit their tastes. 
 
-How this works is that the user might have previously input into the app that they like ‘books’, ‘coffeeshops’, ‘quiet areas’ and ‘cozy ambience’ and the app will dip into the collective data to cross reference these terms against what establishments exist in a 1km radius to the user’s current location. The key here is that the app performs data scraping from trends that matches the user’s interest and personality, and does not only focus on what is popular in the collective. 
+How this works is that the user might have previously input into their app profile that they like _‘books’, ‘coffeeshops’, ‘quiet areas’_ and _‘cozy ambience’_ and the app will dip into the collective data to cross reference these terms against what establishments exist in a 1km radius to the user’s current location. The key here is that the app performs data scraping from trends that matches the user’s interest and personality, and does not only focus on what is popular in the collective.  
 
-If the app finds that 500m away, there is a coffee shop that is known for consistently serving great coffee and that it is currently in a ‘quiet period’, then the app might notify the user with a message such as: 
+For example: If the app finds that 500m away, there is a coffee shop that is known for consistently serving great coffee and that it is currently in a ‘quiet period’, then the app might notify the user with a message such as: 
 
 `‘Hey, so we know you enjoy reading books, coffeeshops and cozy ambience! Did you know that there’s a great little coffee shop just around the corner that has really good coffee and is pretty quiet at this time? Sounds like a great place to check out with a book in hand!’`
 
@@ -121,14 +145,23 @@ This raises the problem space of ‘In the Moment’, which is offering personal
 <br/> 
 
 # 5.0 Plan of Work
+![Workplan](https://i.imgur.com/ZYzsLHu.png)
 
 ### Initial Requirements and Design
+During this phase, research is to be conducted to gauge user needs, requirements and preferences. This is to be done through an analysis of existing solutions of location-based social software. These solutions will be analysed, through looking into strengths and weaknesses of each application. Further research on user context will also be conducted through use cases, personas and scenarios. These will form a context of use for the app and will allow us to develop a strong solution to their needs. 
+
+Work will be commenced and finalised in designing the wireframes and interface mockups for the mobile application. This is done to determine the look and feel of the app before being prototyped in Adobe XD. This low fidelity prototype will be a basic simulation of features and screenflow of the app. User testing is to be carried out to develop an understanding of how users interact with the mocked features of the app. Users will be interviewed and observed during their interaction. The results from these test will be used to identify potential functionality issues and interface design problems that may arise before being programmed. 
 
 ### Prototype and Evaluation
+The prototype and evaluation phase will consist of design adjustments of the low fidelity prototype and software implementation of a functional prototype. Design adjustments will be made by feedback from peers, along with user testing sessions. These adjustment would include redesigning interface screens, simplifying screen flow and exploration of additional/removal of certain functionality.
+
+The implementation of backend end server functionality would have commenced in preparation for the high fidelity prototype. These backend functionalities include: setting up database and integrating web scraping technology into the app. Front end design would have been finalised by this stage, and would have began being coded using HTML and CSS. The front-end UI and back-end functionality would then be integrated together to create the high fidelity prototype. This is to be made before the stand-up in the following week.
 
 ### Iteration and Evaluation
+This phase will involve improving and iterating over the prototype. This is done through peer feedback from the week 11 stand-up, along with additional user testing on the high fidelity prototype. The user testing will gauge how users interact when being recommended choices tailored to their preferences. These users will ideally be from our target audience(i.e. workaholics). They will be prompted to give their thoughts on these recommendations and how the system would better tailor to their wants/needs. During this user testing, observations will be conducted to further identify any design problems.
 
 ### Final Prototype
+This final phase will involve finalising the prototype to be ready for the exhibition. This will involve, fixing, adjusting and refining all design aspects and functionality. By this stage, all crucial functionalities have been implemented and designs have been completed. The final prototype will be a completed functional mobile application, fully integrated with web scraping technology and a personal recommendation system. In addition to the prototype, promotional material will be created to provide an descriptive overview of the objective and design, of the system. 
 
 # 6.0 Team 
 ### Kaira Tse Tse Wong (Project Manager, UX Lead) | [@kaira-w](https://github.com/kaira-w)
@@ -191,6 +224,11 @@ Damian will be responsible for planning and preparing all the testing activities
 
 
 # 7.0 Score Analysis
+![SCORE Analysis Table](https://i.imgur.com/KuUBDRD.png?1)
+
+### Conclusion of SCORE Analysis
+The concept is effective from a system-to-user perspective but not effective at a functional/technical level because certain elements compromise or raise concerns about privacy and intruding on user data. This raises areas for further improvement for the app so that effectiveness of the concept can be increased. As  ‘In the Moment’ aims to normalise data sharing on a systemic level, a particular area in which effectiveness needs to be achieved is the area concerning data privacy and collection.
+
 
 # 8.0 References
 
