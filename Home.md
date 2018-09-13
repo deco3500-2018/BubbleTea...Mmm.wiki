@@ -5,9 +5,9 @@ Welcome to the BubbleTea...Mmm wiki!
 
 ## Progress Documentation
 * [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Research)
-* [Design] (https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Design)
-* [Development] (https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Development)
-* [Testing] (https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Testing)
+* [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Design)
+* [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Development)
+* [Testing](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Testing)
 
 **Week 8**
 - Research - link to the heading
