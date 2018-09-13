@@ -9,8 +9,8 @@ Welcome to the BubbleTea...Mmm wiki!
 * Development
 * Testing
 
-Week 8
+**Week 8**
 - Research - link to the heading
 - Testing - link to the heading
 
-Week 9
+**Week 9**
