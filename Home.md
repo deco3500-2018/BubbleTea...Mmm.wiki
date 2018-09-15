@@ -10,7 +10,10 @@ Welcome to the BubbleTea...Mmm wiki!
 * [Testing](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Testing)
 
 **Week 8**
-- Research - link to the heading
-- Testing - link to the heading
+- Research 
+   - Signs of a workaholic
+   - Data scraping
+- Design 
+
 
 **Week 9**
