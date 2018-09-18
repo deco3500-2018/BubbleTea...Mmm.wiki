@@ -33,3 +33,5 @@ To begin our design process, we first brainstormed and analysed similar apps, Fa
 
 ## Lifestyle page
 ![](https://i.imgur.com/9jsIBeT.png)
+
+# Logo Design
