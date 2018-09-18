@@ -35,3 +35,4 @@ To begin our design process, we first brainstormed and analysed similar apps, Fa
 ![](https://i.imgur.com/9jsIBeT.png)
 
 # Logo Design
+![](https://user-images.githubusercontent.com/30396172/45672958-d4737a80-bb6c-11e8-9f3a-12208b48f8f2.png)
