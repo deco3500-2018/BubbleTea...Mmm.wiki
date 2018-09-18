@@ -1,6 +1,10 @@
 # Existing app analysis
+To begin our design process, we first brainstormed and analysed similar apps, Facebook Local and Meetup for inspiration of the layout and screen flow of 'In the Momment.' In particular looking at their resigration, event search and display UI design.
 
+## Meetup
 ![](https://i.imgur.com/J9OBbMd.png)
+
+## Facebook Local
 ![](https://i.imgur.com/CialQb3.png)
 
 # Wireframe: Sketching
