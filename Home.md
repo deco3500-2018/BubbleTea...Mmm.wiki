@@ -7,6 +7,7 @@ Welcome to the BubbleTea...Mmm wiki!
 **Week 8**
 - [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-8---Research)
    - Signs of a workaholic
+   - User research
    - Data scraping
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-8---Design)
    - Existing design analysis
