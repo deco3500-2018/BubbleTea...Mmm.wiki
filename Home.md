@@ -12,6 +12,7 @@ Welcome to the BubbleTea...Mmm wiki!
    - Existing design analysis
    - Brainstorming
    - Initial wireframe sketches
+   - Logo Design
 
 
 **Week 9**
