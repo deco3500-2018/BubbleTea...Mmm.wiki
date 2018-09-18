@@ -1,4 +1,10 @@
+# Existing app analysis
+
+![](https://i.imgur.com/J9OBbMd.png)
+![](https://i.imgur.com/CialQb3.png)
+
 # Wireframe: Sketching
+
 ## Home and Event page
 ![](https://i.imgur.com/ByJuiC5l.jpg)
 
