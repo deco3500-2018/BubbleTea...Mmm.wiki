@@ -1,5 +1,18 @@
-## Signs of a workaholic 
-...  
+## Signs of Workaholism 
+* Voluntary
+* Involuntary
+* Behavioural
+* Lifestyle Patterns
+
+
+## User Research
+* Different age groups (20s, 40+, 70+)
+* Findings
+* Limitations
+* Unexpected Findings 
+
+### Raw User Interview Results
+
 
 ## Moral and ethics of web scraping  
 ### What is web scraping? 
