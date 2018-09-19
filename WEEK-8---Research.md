@@ -6,6 +6,19 @@
 
 
 ## User Research
+User research was conducted in the forms of interviews and informal discussion to find out the working habits and lifestyle structure of users who may fall under the 'workaholic' label. Users from different age groups were interviewed, to get an understanding of the differences in how 'workaholism' is perceived. The users also come from a variety of backgrounds, such as: 
+* Full time employees
+* Full time student
+* Part time employment & full time study
+ 
+This is because workaholism is not only restricted to 'work'. 'Workaholism' is defined more through a set of behavioural and lifestyle traits than through occupation type, although 'workaholics' are typically perceived to be adults in employment. 
+
+For the sake of understanding the long-term effects of workaholism, retired workaholics were also interviewed. They key questions in this early round of user research is to firstly understand: 
+1. Lifestyle structure - specifically finding out the work hours : leisure hours ratio
+2. Priority of work in daily life
+3. Whether they are ever truly 'off work' even when not working/studying
+4. Perception of workaholics and whether they believe they are one 
+
 * Different age groups (20s, 40+, 70+)
 * Findings
 * Limitations
