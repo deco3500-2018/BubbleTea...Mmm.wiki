@@ -1,4 +1,6 @@
 ## Signs of Workaholism 
+
+
 * Voluntary
 * Involuntary
 * Behavioural
@@ -6,7 +8,7 @@
 
 
 ## User Research
-User research was conducted in the forms of interviews and informal discussion to find out the working habits and lifestyle structure of users who may fall under the 'workaholic' label. Users from different age groups were interviewed, to get an understanding of the differences in how 'workaholism' is perceived. The users also come from a variety of backgrounds, such as: 
+User research was conducted in the forms of interviews and informal discussion to find out the working habits and lifestyle structure of users who may fall under the 'workaholic' label. Users from different age groups (20s, 40+ and 70+) were interviewed, to get an understanding of the differences in how 'workaholism' is perceived. The users also come from a variety of backgrounds, such as: 
 * Full time employees
 * Full time student
 * Part time employment & full time study
@@ -19,13 +21,40 @@ For the sake of understanding the long-term effects of workaholism, retired work
 3. Whether they are ever truly 'off work' even when not working/studying
 4. Perception of workaholics and whether they believe they are one 
 
-* Different age groups (20s, 40+, 70+)
+
+### User Research Analysis
 * Findings
+   First, in order to understand the baseline criteria for identifying a 'workaholic', we looked at what 'normal' working hours were defined for a standard full time employee and calculated the recommended study time for a full time study doing a full course load. 
+
+   For a standard full time employee, 38 hours is the 'maximum' working hours allocated per week not counting additional (overtime) hours. [Link to source](https://www.fairwork.gov.au/how-we-will-help/templates-and-guides/fact-sheets/minimum-workplace-entitlements/maximum-weekly-hours)
+
+   For a standard full time student doing a full load, it is recommended that they dedicate around 40 hours on average per week to study. This includes all class contact as well as study and assignment preparation. [Link to source](https://law.uq.edu.au/student-support/announcements-policies/study-load-expectations)
+
+   In comparison, the total work and study hours of the interviewees well exceeded that range by at least half of the total hours. To
 * Limitations
 * Unexpected Findings 
 
 ### Raw User Interview Results
+#### User 1
+![user 1](https://i.imgur.com/06Whbhd.png)
 
+**Post Interview Discussion**
+
+**1. What would you do if you had an additional 4 hours of free time per week?**
+
+   The user would try out things that they have been wanting to try out but haven't had time to do so. Examples cited were either going to new places, catching up with friends or travelling.
+
+**2. Are you able to envision yourself using an app like In the Moment?**
+
+   Perhaps but not really, as user thinks that even with the data scraping in place it will still be hard to predict things that they user really wants to do because the desire to do 'something' is really fickle and changes very quickly. However, user mentioned that in the scenario where there is a specific kind of place/activity that she wants to check out, In the Moment would probably come in pretty useful. User also mentioned that they don't know if they would use an app like In the Moment frequently, because it depends on the way the app conveys the recommendations. For example, user stated that constant popups are annoying and they would just swipe the notifications away without looking.
+
+
+**3. What would the ideal version of ‘In the Moment’ be able to do for you?** 
+
+   Ideally, an app like that would have a feature of tracking how much 'free time' the user has spent in a week and compares it against the ours that they've invested in work → Sometime like a work : leisure ratio tracker. This is so that when the user has unknowingly spent too much time on work, the app system will automatically generate recommendations to remind users to step back from work and relax for a bit to prevent burn out. Another element that they user mentioned they would like to see is the integration of 'time management' alongside 'recommendation'. 
+
+#### User 2
+![user 2](https://i.imgur.com/6oSgnb1.png)
 
 ## Moral and ethics of web scraping  
 ### What is web scraping? 
