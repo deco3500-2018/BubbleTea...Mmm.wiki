@@ -23,6 +23,7 @@ Guest mode is a unique feature to our app. It allows users quickly find an event
 
 # Footer bar
 ![](https://i.imgur.com/ruYxRdy.png)
+
 The footer bar consists of four buttons: home, explore, events and lifestyle. This footer bar will be available on every page for easy access, except for the account page. 
 
 # Wireframe: Digital Version
