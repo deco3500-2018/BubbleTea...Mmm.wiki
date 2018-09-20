@@ -18,7 +18,8 @@ Based on our discussion, we further generated some very rough wireframe sketches
 
 # Workflow
 ![](https://i.imgur.com/XZJxqxP.png)
-Based on the discussion and the wireframe sketches, we have created an initial workflow of the app. In particular, in order to distinguish the app from other similar apps, rather than just have a normal selection format, we have created an interactive quiz format for the app. More user research must be conducted to assess whether the quiz format is suitable or it is too hard to gather users' interest. 
+Based on the discussion and the wireframe sketches, we have created an initial workflow of the app. In particular, in order to distinguish the app from other similar apps, rather than just have a normal selection format, we have created an interactive quiz format for the app. This is introduced during the interest selection screen. More user research must be conducted to assess whether the quiz format is suitable or it is too hard to gather users' interest.
+Guest mode is a unique feature to our app. It allows users quickly find an event without having the need to login and save their interests.  
 
 # Footer bar
 ![](https://i.imgur.com/ruYxRdy.png)
