@@ -17,3 +17,15 @@ Welcome to the BubbleTea...Mmm wiki!
 
 
 **Week 9**
+- [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9---Research)
+   - User Interview Analysis
+   - Areas for Improvements
+   - Specific Lifestyle Patterns
+- [Design]
+   - Different app layouts
+   - UI Variations
+   - Additional Wireframes
+- [UX]
+   - Scenarios
+   - Personas
+   - User Test Plan
