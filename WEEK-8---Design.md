@@ -11,9 +11,16 @@ To begin our design process, we first brainstormed and analysed similar apps, Fa
 As a group, we discussed and analysed on the screen flow of existing apps, outlining what areas could be taken into consideration for 'In the Moment' and what could be left out. 
 ![](https://i.imgur.com/K7JRtsz.png)
 
+
 # Wireframe: Sketching
 Based on our discussion, we further generated some very rough wireframe sketches that embodies most of the functionalities we had proposed in our poposal document. 
 ![](https://i.imgur.com/7ycgAzO.png) 
+
+# Workflow
+![](https://i.imgur.com/XZJxqxP.png)
+
+# Footer bar
+![](https://i.imgur.com/ruYxRdy.png)
 
 # Wireframe: Digital Version
 
