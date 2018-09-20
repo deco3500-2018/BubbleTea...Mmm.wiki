@@ -21,11 +21,13 @@ Welcome to the BubbleTea...Mmm wiki!
    - User Interview Analysis
    - Areas for Improvements
    - Specific Lifestyle Patterns
-- [Design]
+- [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-Design)
    - Different app layouts
    - UI Variations
    - Additional Wireframes
-- [UX]
+
+**Week 9 & Mid-Sem Break**
+- [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-10-UX)
    - Scenarios
    - Personas
    - User Test Plan
