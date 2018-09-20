@@ -7,16 +7,12 @@ To begin our design process, we first brainstormed and analysed similar apps, Fa
 ## Facebook Local
 ![](https://i.imgur.com/CialQb3.png)
 
+# Discussion 
+![](https://i.imgur.com/K7JRtsz.png)
+
 # Wireframe: Sketching
+![](https://i.imgur.com/7ycgAzO.png)
 
-## Home and Event page
-![](https://i.imgur.com/ByJuiC5l.jpg)
-
-## Explore and Account page
-![](https://i.imgur.com/gvwfZT2l.jpg)
- 
-## Lifestyle
-![](https://i.imgur.com/02avLDll.jpg)
 # Wireframe: Digital Version
 
 ##  Home page 
