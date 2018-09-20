@@ -1,6 +1,5 @@
 ## Signs of Workaholism 
 
-
 * Voluntary
 * Involuntary
 * Behavioural
@@ -23,7 +22,7 @@ For the sake of understanding the long-term effects of workaholism, retired work
 
 
 ### User Research Analysis
-* Findings
+#### Findings
    First, in order to understand the baseline criteria for identifying a 'workaholic', we looked at what 'normal' working hours were defined for a standard full time employee and calculated the recommended study time for a full time study doing a full course load. 
 
    For a standard full time employee, 38 hours is the 'maximum' working hours allocated per week not counting additional (overtime) hours. [Link to source](https://www.fairwork.gov.au/how-we-will-help/templates-and-guides/fact-sheets/minimum-workplace-entitlements/maximum-weekly-hours)
@@ -32,12 +31,18 @@ For the sake of understanding the long-term effects of workaholism, retired work
 
    In comparison, the total work and study hours of the interviewees well exceeded that range by at least half of the total hours. 
 
-Also, interviewees were found to have around 10-20% of their total working hours on either recreational activities or free time but not both. For example, a user that worked 60 hours a week only spent 5 hours on recreational activities and stated that they did not have any more 'free time'. Another user who studied and worked 80 hours in total only spent 15 hours on leisure activities and also noted that they did not have any other 'free time' remaining. 
+Also, interviewees were found to spend around 10-20% of their total working hours on either recreational activities or free time but not both. For example, a user that worked 60 hours a week only spent 5 hours on recreational activities and stated that they did not have any more 'free time'. Another user who studied and worked 80 hours in total only spent 15 hours on leisure activities and also noted that they did not have any other 'free time' remaining. 
 
-* Areas for Improvement 
+* mention about potential for burn out (physical and mental)
+* discuss interview with 70+ retired workaholic who mentioned many effects that he experienced as a result of being a workaholic
+
+#### Areas for Improvement 
+Currently just a rough outline for now. 
 - can't make it too intrusive
 - time management aspect (tracking work to leisure time ratio)
 - more ways of encouraging engagement with app
+- having the option to set 'black out periods' so the app doesn't interrupt user during certain time blocks each day
+- recommendation for 'at home' activities that users can do at home
 
 ### Raw User Interview Results
 #### User 1
