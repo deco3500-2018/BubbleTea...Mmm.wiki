@@ -61,6 +61,16 @@ Also, interviewees were found to have around 10-20% of their total working hours
 #### User 2
 ![user 2](https://i.imgur.com/6oSgnb1.png)
 
+
+### User 3
+
+### User 4
+![](https://user-images.githubusercontent.com/30396172/45788999-e8c88c00-bcc0-11e8-8bb2-0a78136473e3.PNG)
+
+### User 5
+![](https://user-images.githubusercontent.com/30396172/45788997-e82ff580-bcc0-11e8-8324-82d63eebd246.PNG)
+
+
 ## Moral and ethics of web scraping  
 ### What is web scraping? 
  According to technopedia "Web scraping is essentially a form of data mining. Items like weather reports, auction details, market pricing, or any other list of collected data can be sought in Web scraping efforts." In particular, this is an automated process of extracting data from web pages and then copy it into a central database or spreadsheet. It can be done under transparency so any pages that can be found using a web browser can be scrapped without the owner's notice. As a result, it often comes with a lot of controversies because many websites don't allow web scraping. Therefore, in order to incorporate web scraping into 'In the Moment', it is important to research into what can be legally scrapped. 
