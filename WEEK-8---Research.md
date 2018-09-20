@@ -1,9 +1,25 @@
-## Signs of Workaholism 
+## Research on Workaholism 
 
-* Voluntary
-* Involuntary
-* Behavioural
-* Lifestyle Patterns
+### Impact of Workaholism
+https://www.tandfonline.com/doi/abs/10.1080/10887150802371781
+
+### Work & Leisure
+https://www.tandfonline.com/doi/abs/10.1080/03069880412331335902
+
+Workaholism and daily recovery: A day reconstruction study of leisure activities - https://onlinelibrary.wiley.com/doi/abs/10.1002/job.1796
+
+### Behavioural Signs of Workaholics
+_Respondents with a high level of occupational satisfaction worked more hours per week than those with a low level of occupational satisfaction. The same can be stated of self‐employed versus salaried workers. On the other hand, people with a high level of family centrality worked few hours per week than those with a low level of family centrality. The same was revealed with people who defined an activity as work if “you do it at a certain time,” compared with those who did not define it thus. No significant difference in weekly work hours was found between respondents with a high level of leisure centrality and those with a low level of leisure centrality. A one‐way ANOVA revealed a significant effect for religiosity: secular people worked more hours per week than non‐secular people (religious and those with a loose contact with religion)._
+
+Link: https://www.emeraldinsight.com/doi/full/10.1108/09534810410554524
+
+### Lifestyle Patterns
+* Many work long hours weekly
+* Average work hours 38 hrs for full time (non-inclusive of overtime)
+* Over a third of workers will work ~50 hours including 10 hrs ot
+* Workaholics (the interviewed ones) are shown to work/study >70 hrs weekly, topping out at 90/100 hours per week. This is almost double the working hours of an average full time employee
+* The interviewed workaholics were found to have either no free time or personal interest/recreational activities hours. None of the interviewed workaholics had both. If a workaholic chose to pursue recreational activities, then they would have no time left for ‘free time’ where they did nothing/relax. Likewise, if a workaholic chose to not do anything with the ‘free time’ they had and just relax, then they would not have any time for recreational activities
+
 
 
 ## User Research
@@ -29,11 +45,13 @@ For the sake of understanding the long-term effects of workaholism, retired work
 
    For a standard full time student doing a full load, it is recommended that they dedicate around 40 hours on average per week to study. This includes all class contact as well as study and assignment preparation. [Link to source](https://law.uq.edu.au/student-support/announcements-policies/study-load-expectations)
 
+   DISCUSS WORKAHOLICS DEFINITION - http://www.apa.org/science/about/psa/2016/04/workaholism.aspx 
+
    In comparison, the total work and study hours of the interviewees well exceeded that range by at least half of the total hours. 
 
 Also, interviewees were found to spend around 10-20% of their total working hours on either recreational activities or free time but not both. For example, a user that worked 60 hours a week only spent 5 hours on recreational activities and stated that they did not have any more 'free time'. Another user who studied and worked 80 hours in total only spent 15 hours on leisure activities and also noted that they did not have any other 'free time' remaining. 
 
-* mention about potential for burn out (physical and mental)
+* mention about potential for burn out (physical and mental) - https://www.sciencedirect.com/science/article/pii/S2213058614000072 
 * discuss interview with 70+ retired workaholic who mentioned many effects that he experienced as a result of being a workaholic
 
 #### Areas for Improvement 
