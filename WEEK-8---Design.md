@@ -40,12 +40,12 @@ Based on our discussion, we further generated some very rough wireframe sketches
 ![](https://i.imgur.com/9jsIBeT.png)
 
 # Logo Design
-This is the final logo design for In the Moment. The logo is illustrated to show two people meeting up.
+This is the final logo design for our app In the Moment. The logo is illustrated to show two people meeting up.
  
 ![](https://user-images.githubusercontent.com/30396172/45672958-d4737a80-bb6c-11e8-9f3a-12208b48f8f2.png)
 
 ## Initial Logo Designs
 
-These designs were initial designs of the logo. 
+These designs were initial designs of the logo. Different variations were made to show the meetup of two people. These ideas were eventually scrapped as they did not cleanly show the concept of meeting others. As meeting others is core to our app, the final logo needed to illustrate this idea effectively. 
 
 ![](https://user-images.githubusercontent.com/30396172/45673300-ab9fb500-bb6d-11e8-9e97-5e4228caaf11.png)
