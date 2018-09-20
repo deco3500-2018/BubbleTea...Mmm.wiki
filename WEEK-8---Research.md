@@ -30,9 +30,14 @@ For the sake of understanding the long-term effects of workaholism, retired work
 
    For a standard full time student doing a full load, it is recommended that they dedicate around 40 hours on average per week to study. This includes all class contact as well as study and assignment preparation. [Link to source](https://law.uq.edu.au/student-support/announcements-policies/study-load-expectations)
 
-   In comparison, the total work and study hours of the interviewees well exceeded that range by at least half of the total hours. To
-* Limitations
-* Unexpected Findings 
+   In comparison, the total work and study hours of the interviewees well exceeded that range by at least half of the total hours. 
+
+Also, interviewees were found to have around 10-20% of their total working hours on either recreational activities or free time but not both. For example, a user that worked 60 hours a week only spent 5 hours on recreational activities and stated that they did not have any more 'free time'. Another user who studied and worked 80 hours in total only spent 15 hours on leisure activities and also noted that they did not have any other 'free time' remaining. 
+
+* Areas for Improvement 
+- can't make it too intrusive
+- time management aspect (tracking work to leisure time ratio)
+- more ways of encouraging engagement with app
 
 ### Raw User Interview Results
 #### User 1
