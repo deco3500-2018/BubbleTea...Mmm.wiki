@@ -13,14 +13,16 @@ As a group, we discussed and analysed on the screen flow of existing apps, outli
 
 
 # Wireframe: Sketching
-Based on our discussion, we further generated some very rough wireframe sketches that embodies most of the functionalities we had proposed in our poposal document. 
+Based on our discussion, we further generated some very rough wireframe sketches that embody most of the functionalities we had proposed in our proposal document. 
 ![](https://i.imgur.com/7ycgAzO.png) 
 
 # Workflow
 ![](https://i.imgur.com/XZJxqxP.png)
+Based on the discussion and the wireframe sketches, we have created an initial workflow of the app. In particular, in order to distinguish the app from other similar apps, rather than just have a normal selection format, we have created an interactive quiz format for the app. More user research must be conducted to assess whether the quiz format is suitable or it is too hard to gather users' interest. 
 
 # Footer bar
 ![](https://i.imgur.com/ruYxRdy.png)
+The footer bar consists of four buttons: home, explore, events and lifestyle. This footer bar will be available on every page for easy access, except for the account page. 
 
 # Wireframe: Digital Version
 
