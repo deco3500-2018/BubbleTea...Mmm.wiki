@@ -30,7 +30,7 @@ Welcome to the BubbleTea...Mmm wiki!
    - Additional Wireframes
 
 **Week 9 & Mid-Sem Break**
-- [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-10-UX)
+- [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-Mid-Sem-UX)
    - Scenarios
    - Personas
    - User Test Plan
