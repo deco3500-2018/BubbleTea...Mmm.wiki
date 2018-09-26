@@ -19,7 +19,7 @@ Welcome to the BubbleTea...Mmm wiki!
    - Logo Design
 
 
-**Week 9**
+**Week 9 & Mid-Sem Break**
 - [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9---Research)
    - User Interview Analysis
    - Areas for Improvements
@@ -28,9 +28,12 @@ Welcome to the BubbleTea...Mmm wiki!
    - Different app layouts
    - UI Variations
    - Additional Wireframes
-
-**Week 9 & Mid-Sem Break**
+   - How to pull information from social media account 
 - [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-Mid-Sem-UX)
    - Scenarios
    - Personas
    - User Test Plan
+- [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-Mid-Sem-Development)
+   - Implementing basic data scraping from Eventbrite
+
+
