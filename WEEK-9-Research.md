@@ -3,18 +3,15 @@
 # Areas for Improvement
     
 # Research - Specific Lifestyle Patterns
-
 Relevant to recommendation (maybe by age group, occupation type, not just interest areas)
     
 
-# User Scenarios
-## Considerations
-* **Burn out** - depending on the occupation, work hours and level of mental or physical effort required when working, burn outs occur differently across individuals. 
+# Workaholism - Considerations
+* **Burn out** - depending on the occupation, work hours and level of mental or physical effort required when working, burn outs occur differently across individuals. According to [an article by Innanen, Tolvanen & Salmela-Aro](https://www.sciencedirect.com/science/article/pii/S2213058614000072), which focuses on burnout, work engagement and workaholism amongst highly educated employees, burnout is comprised of high levels of exhaustion and cynicism, and a low level of work efficacy. 
 
-Souce: https://www.sciencedirect.com/science/article/pii/S2213058614000072
-> The three-dimensional model of burnout comprises high levels of exhaustion and cynicism and a low level of professional efficacy (Maslach, Schaufeli, & Leiter, 2001). Exhaustion refers to the stress dimension of burnout and to a lack of mental energy; cynicism, the cognitive dimension of burnout, refers to negative attitudes toward one's work and co-workers; and professional efficacy refers to one's beliefs in one's efficacy at work (Maslach & Leiter, 2008). Recently, increased research interest has been shown in workaholism, the other negative form of work-related well-being in the circumplex model of SWB (Hakanen & Schaufeli, 2012a). Workaholism is generally described as a tendency to work excessively hard (Oates, 1968, McMillan et al., 2001), and is marked by being obsessed with work and unwillingness to disengage from work (i.e. psychological dependence on work) (McMillan and O’Driscoll, 2004, Shimazu and Schaufeli, 2009). Workaholics have an extremely powerful desire to achieve (Mudrack, 2006, Mudrack and Naughton, 2001), and hence are unable to resist a compulsive need to work (Taris, Schaufeli, & Shimazu, 2010). In pursuit of achievement, workaholics expend a lot of energy on work without sufficient recovery (Sonnentag and Zijlstra, 2006, Porter, 2001). The most obvious characteristic of workaholics is an addiction to work, meaning that they tend to work harder than is required and reject other life contexts (Schaufeli, Taris, & Bakker, 2008). Berglass (Berglass, 2013) found workaholics’ lack of the capacity or willingness to engage in intimacy with others (i.e. a propensity to social pessimism). Thus, focusing on work may serve as an excuse to avoid participating in social functions at work. As a consequence they have poor relationship quality (Bakker, Demerouti, & Burke, 2009), and poor life satisfaction (Taris, Schaufeli, & Verhoeven, 2005).
-
-
+   * Exhaustion - the stress dimension of burnout and to a lack of mental energy
+   * Cynicism - negative attitudes toward one's work and co-workers (and also a general negative perspective towards life)
+   * Work Efficacy - one's beliefs in one's efficacy at work
 
 * **Fatigue** - For a tradesman working a physically demanding job, they might experience a higher level of physical fatigue whereas a surgeon or lawyer might experience a higher level of mental fatigue (as they do not have the job requirement to perform high amounts of physically taxing activities). Fatigue as a result of workaholism is chronic and leads to health problems later down the line. From [an article by Dr. Barbara Killinger, ](https://www.psychologytoday.com/au/blog/the-workaholics/201205/the-workaholic-breakdown-syndrome-chronic-fatigue) chronic fatigue occurs when both the mind and body of a person are drained of energy as a result of working and doing more than they should handle.
  
@@ -28,9 +25,3 @@ Souce: https://www.sciencedirect.com/science/article/pii/S2213058614000072
    For an office workaholic, who might work between the 8 am - 9 pm time period, by the time they finish work many places would have already been closed or would be closing soon. This makes it hard for them to do activities that require an establishment's service. As such, it is harder for workaholics that work a certain time frame to be able to attend event based or externally based activities. 
 
    Taking this into account, In the Moment needs to consider how to best tailor recommendations that can find replacement activities for workaholics who work in time frames that clash with the opening hours of establishments and typical event times.  
-
-## Extreme Workaholic 
-
-## Typical Workaholic 
-
-## Mild Workaholic
