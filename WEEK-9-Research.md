@@ -66,7 +66,9 @@ It offers a lot of different information that can be gathered such as the user's
 
 https://developers.facebook.com/docs/graph-api/reference/page/
 
-Lastly, Facebook API can be easily integrated with websites through PHP and using an open source SDK available on Github. (https://developers.facebook.com/docs/reference/php/)
+Lastly, Facebook API can be easily integrated with websites through PHP and using an open source SDK available on Github. 
+
+https://developers.facebook.com/docs/reference/php/
 
 ### Twitter
 For twitter it is similar but a bit more difficult, the Twitter API contains tweet timelines that turn a list of recent tweets the user posted. For authenticated users, it can get the recent tweets by the users as well as the people they follow. 
