@@ -24,7 +24,7 @@ Welcome to the BubbleTea...Mmm wiki!
    - User Interview Analysis
    - Areas for Improvements
    - Specific Lifestyle Patterns
-   - How to pull information from social media account 
+   - Gathering user's interesting through social media activities
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-Design)
    - Different app layouts
    - UI Variations
