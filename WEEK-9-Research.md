@@ -1,10 +1,24 @@
 # User Interviews Analysis
+* Many work long hours weekly
+* Average work hours ~40 hrs for full time (non-inclusive of overtime)
+* Over a third of workers will work ~50 hours including 10 hrs ot
+* Workaholics (the interviewed ones) are shown to work/study >70 hrs weekly, topping out at 90/100 hours per week. This is almost double the working hours of an average full time employee
+* The interviewed workaholics were found to have either no free time or personal interest/recreational activities hours. None of the interviewed workaholics had both. If a workaholic chose to pursue recreational activities, then they would have no time left for ‘free time’ where they did nothing/relax. Likewise, if a workaholic chose to not do anything with the ‘free time’ they had and just relax, then they would not have any time for recreational activities
+
 
 # Areas for Improvement
+* Time management aspect to be included
+* Ideally, an app like that would have a feature of tracking how much 'free time' the user has spent in a week and compares it against the ours that they've invested in work → Sometime like a work : leisure ratio tracker. This is so that when the user has unknowingly spent too much time on work, the app system will automatically generate recommendations to remind users to step back from work and relax for a bit to prevent burn out. Another element that they user mentioned they would like to see is the integration of 'time management' alongside 'recommendation'.
+* Perhaps but not really, as user thinks that even with the data scraping in place it will still be hard to predict things that they user really wants to do because the desire to do 'something' is really fickle and changes very quickly. However, user mentioned that in the scenario where there is a specific kind of place/activity that she wants to check out, In the Moment would probably come in pretty useful. User also mentioned that they don't know if they would use an app like In the Moment frequently, because it depends on the way the app conveys the recommendations. For example, user stated that constant popups are annoying and they would just swipe the notifications away without looking.
+
     
 # Research - Specific Lifestyle Patterns
-Relevant to recommendation (maybe by age group, occupation type, not just interest areas)
-    
+Relevant to recommendation 
+* age group
+* occupation type --> working hours
+* culture
+* personality type (introvert vs. extrovert)
+
 
 # Workaholism - Considerations
 * **Burn out** - depending on the occupation, work hours and level of mental or physical effort required when working, burn outs occur differently across individuals. According to [an article by Innanen, Tolvanen & Salmela-Aro](https://www.sciencedirect.com/science/article/pii/S2213058614000072), which focuses on burnout, work engagement and workaholism amongst highly educated employees, burnout is comprised of high levels of exhaustion and cynicism, and a low level of work efficacy. 
