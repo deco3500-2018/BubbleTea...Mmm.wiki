@@ -20,7 +20,7 @@ Welcome to the BubbleTea...Mmm wiki!
 
 
 **Week 9 & Mid-Sem Break**
-- [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9---Research)
+- [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-Research)
    - User Interview Analysis
    - Areas for Improvements
    - Specific Lifestyle Patterns
