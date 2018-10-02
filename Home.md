@@ -38,12 +38,12 @@ Welcome to the BubbleTea...Mmm wiki!
 
 **Week 10**
 - [Research]()
-   - 
+
 - [Design]()
-   - 
+
 - [UX]()
-   - 
+
 - [Development]()
-   - 
+ 
 
 
