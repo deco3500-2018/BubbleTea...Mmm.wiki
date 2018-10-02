@@ -4,7 +4,7 @@ Welcome to the BubbleTea...Mmm wiki!
 * [Project Proposal](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
 * UX Profile
 * Technical Specification
-* UI Specification
+* [UI Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/UI-Specification)
 
 ## Progress Documentation
 **Week 8**
