@@ -32,18 +32,19 @@ Welcome to the BubbleTea...Mmm wiki!
 - [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-Mid-Sem-UX)
    - Scenarios
    - Personas
-   - User Test Plan
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-Mid-Sem-Development)
    - Implementing basic data scraping from Eventbrite
 
 **Week 10**
-- [Research]()
-
-- [Design]()
-
+- [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Research)
+   - Areas for Improvement
+- [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Design)
+   - UI Variations
 - [UX]()
-
-- [Development]()
+   - User Test Plan
+- [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Development)
+   - Index page
+   - Set up database
  
 
 
