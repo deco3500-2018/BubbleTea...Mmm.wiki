@@ -24,3 +24,4 @@
 Based on the feedback received from our proposal, Team Bubble Tea...Mmm has come together and redesigned our app. "In The Moment" has shifted its interaction and focus to our users by focusing on users' input. 
 
 ## New Sketch 
+![](https://i.imgur.com/wOlRegp.png)
