@@ -14,8 +14,13 @@
 * Potential direction would be looking at examining the ways that a context can be defined. Then through the use of this type of data you can see how you might be able to contribute some academic knowledge to this domain area. 
 
 * Should be focused on gaining a full understanding of the user rather than following the usability focused HCI timeline.  
-   - How does your technology fit into the context. 
+   - How does your technology fit into the context?
    - How does this technology change how the user interacts with the context? 
    - How does the technology change how the user interacts with other people? 
    - How does the technology change how people interact with their context? 
    - How does it change how the context is viewed? How does this alter peoples situational awareness of the space? 
+
+# New design 
+Based on the feedback received from our proposal, Team Bubble Tea...Mmm has come together and redesigned our app. "In The Moment" has shifted its interaction and focus to our users by focusing on users' input. 
+
+## New Sketch 
