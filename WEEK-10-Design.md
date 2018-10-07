@@ -25,3 +25,13 @@ Based on the feedback received from our proposal, Team Bubble Tea...Mmm has come
 
 ## New Sketch 
 ![](https://i.imgur.com/wOlRegp.png)
+
+## New Design 
+These are the first designs for the new idea. It is still really simple and plain at the moment. 
+![](https://i.imgur.com/OMHUuT3.png)
+![](https://i.imgur.com/y1yVRCk.png)
+![](https://i.imgur.com/o8NOgxY.png)
+![](https://i.imgur.com/YeTm5id.png)
+![](https://i.imgur.com/0mquCso.png)
+![](https://i.imgur.com/ObPKDAq.png)
+![](https://i.imgur.com/S7SYxj6.png)
