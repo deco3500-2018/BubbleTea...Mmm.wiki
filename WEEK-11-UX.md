@@ -1,6 +1,7 @@
+# User Testing
 On Monday, 8th of October, our team has conducted a short user testing with one user to collect early feedback for the new idea and workflow of the system. 
-# Information:
-## Tester: 
+## Information:
+### Tester: 
 **Name:** John Chu
 
 **Age:** 21
