@@ -40,11 +40,10 @@ Welcome to the BubbleTea...Mmm wiki!
    - Areas for Improvement
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Design)
    - UI Variations
-- [UX]()
-   - User Test Plan
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Development)
    - Index page
    - Set up database
+   - Started looking into data scraping using Facebook API
 
 **Week 11**
 - [Design]()
