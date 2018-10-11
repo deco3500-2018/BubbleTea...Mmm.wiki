@@ -3,7 +3,7 @@ Welcome to the BubbleTea...Mmm wiki!
 ## Key Pages
 * [Project Proposal](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
 * UX Profile
-* Technical Specification
+* [Technical Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Technical-Spec-Sheet)
 * [UI Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/UI-Specification)
 
 ## Progress Documentation
