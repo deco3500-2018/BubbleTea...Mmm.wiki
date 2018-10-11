@@ -46,10 +46,10 @@ Welcome to the BubbleTea...Mmm wiki!
    - Started looking into data scraping using Facebook API
 
 **Week 11**
-- [Design]()
+- [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-Design)
    - Finalisation of style - flat design
    - UI Revision
-- [UX]()
+- [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-UX)
    - User Testing
 - [Development]()
    - Facebook API
