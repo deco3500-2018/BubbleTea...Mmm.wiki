@@ -45,6 +45,18 @@ Welcome to the BubbleTea...Mmm wiki!
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Development)
    - Index page
    - Set up database
+
+**Week 11**
+- [Design]()
+   - Finalisation of style - flat design
+   - UI Revision
+- [UX]()
+   - User Testing
+- [Development]()
+   - Facebook API
+   - Deciding mocked vs. fully coded components
+   - Building initial pages - login, register and refine index. 
+
  
 
 
