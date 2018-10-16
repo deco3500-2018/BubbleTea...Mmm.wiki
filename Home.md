@@ -1,5 +1,7 @@
 Welcome to the BubbleTea...Mmm wiki!
 
+Zone: https://s4436053-inthemoment.uqcloud.net/
+
 ## Key Pages
 * [Project Proposal](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
 * UX Profile
@@ -56,6 +58,16 @@ Welcome to the BubbleTea...Mmm wiki!
    - Deciding mocked vs. fully coded components
    - Building initial pages - login, register and refine index. 
 
- 
-
-
+**Week 12**
+- [Design]()
+   - Updating layout
+- [UX]()
+   - User Testing
+- [Development]()
+   - Front end
+      - Activity recommendation pages
+      - Re-doing login/register page to have form fields instead of just underbar (hard to see)
+      - Finalising footer bar
+      - Hard coding sample user profile - test login will happen with this profile.
+   - Back end
+  
