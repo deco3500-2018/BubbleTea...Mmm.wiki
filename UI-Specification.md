@@ -1,3 +1,3 @@
-**Icons**: [Material Design Icons](https://material.io/tools/icons/?style=baseline)
+**Icons**: [Material Design Icons](http://zavoloklom.github.io/material-design-iconic-font/icons.html)
 
 **UI Library**: [Onsen UI](https://onsen.io/)
