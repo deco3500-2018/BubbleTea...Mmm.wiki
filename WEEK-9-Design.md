@@ -24,6 +24,6 @@ This layout design is the most similar to our wireframe design as we have the ma
 The second option is pretty similar to the first one. We just added in an image to add more visual elements to the home page. 
 
 ## 3rd option
-![](https://imgur.com/a/0bLyumb)
+![](https://i.imgur.com/oXIM4VM.png)
 
 The third option is a bit different from the first two, while we decided to simplify the home page by putting the information on the actual map. However, due to the available map area, we cannot display all the information we wanted. 
