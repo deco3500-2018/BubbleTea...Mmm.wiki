@@ -58,12 +58,12 @@
 
 **Week 12**
 - [Design]()
+   - Deciding mocked vs. fully coded components
    - Updating layout
 - [UX]()
    - User Testing
 - [Development]()
    - Front end
-      - Deciding mocked vs. fully coded components
       - Activity recommendation pages
       - Re-doing login/register page to have form fields instead of just underbar (hard to see)
       - Finalising footer bar
