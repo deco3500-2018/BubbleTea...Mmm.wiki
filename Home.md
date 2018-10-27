@@ -1,10 +1,10 @@
-Welcome to the BubbleTea...Mmm wiki!
-
-Zone: https://s4436053-inthemoment.uqcloud.net/
+**Zone:** https://inthemoment.uqcloud.net/
 
 ## Key Pages
 * [Project Proposal](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
-* UX Profile
+* [Design Process Overview](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Design-Process-Overview)
+
+## Specifications
 * [Technical Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Technical-Spec-Sheet)
 * [UI Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/UI-Specification)
 
