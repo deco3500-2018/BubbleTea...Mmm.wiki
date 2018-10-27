@@ -45,7 +45,6 @@
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Development)
    - Index page
    - Set up database
-   - Started looking into data scraping using Facebook API
 
 **Week 11**
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-Design)
@@ -53,9 +52,8 @@
    - UI Revision
 - [UX](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-UX)
    - User Testing
-- [Development]()
+- [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-Development)
    - Facebook API
-   - Deciding mocked vs. fully coded components
    - Building initial pages - login, register and refine index. 
 
 **Week 12**
@@ -65,6 +63,7 @@
    - User Testing
 - [Development]()
    - Front end
+      - Deciding mocked vs. fully coded components
       - Activity recommendation pages
       - Re-doing login/register page to have form fields instead of just underbar (hard to see)
       - Finalising footer bar
