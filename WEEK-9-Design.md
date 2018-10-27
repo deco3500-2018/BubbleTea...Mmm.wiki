@@ -27,7 +27,3 @@ The second option is pretty similar to the first one. We just added in an image 
 ![](https://imgur.com/a/0bLyumb)
 
 The third option is a bit different from the first two, while we decided to simplify the home page by putting the information on the actual map. However, due to the available map area, we cannot display all the information we wanted. 
-
-
-# Additional Wireframes
-We did not come up with an additional wireframe in week 9
