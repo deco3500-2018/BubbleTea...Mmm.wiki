@@ -2,6 +2,8 @@
 
 ### Impact of Workaholism
 https://www.tandfonline.com/doi/abs/10.1080/10887150802371781
+https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291099-1700%28200001%2916%3A1%3C11%3A%3AAID-SMI825%3E3.0.CO%3B2-U
+
 
 ### Work & Leisure
 https://www.tandfonline.com/doi/abs/10.1080/03069880412331335902
@@ -9,9 +11,20 @@ https://www.tandfonline.com/doi/abs/10.1080/03069880412331335902
 Workaholism and daily recovery: A day reconstruction study of leisure activities - https://onlinelibrary.wiley.com/doi/abs/10.1002/job.1796
 
 ### Behavioural Signs of Workaholics
-_Respondents with a high level of occupational satisfaction worked more hours per week than those with a low level of occupational satisfaction. The same can be stated of self‐employed versus salaried workers. On the other hand, people with a high level of family centrality worked few hours per week than those with a low level of family centrality. The same was revealed with people who defined an activity as work if “you do it at a certain time,” compared with those who did not define it thus. No significant difference in weekly work hours was found between respondents with a high level of leisure centrality and those with a low level of leisure centrality. A one‐way ANOVA revealed a significant effect for religiosity: secular people worked more hours per week than non‐secular people (religious and those with a loose contact with religion)._
+1. Working long hours per week
+2. Low number of hours dedicated to leisure ('non-work') activities
+3. Workaholism is found to be correlated with poorer emotional and physical well-being so mental/physical exhaustion would be commonly seen in workaholics. This exhaustion leads to 'burn-out' where the exhaustion levels are too much for the individual to handle and they end with suffering from health issues. 
+
+**Background Information**
 
 Link: https://www.emeraldinsight.com/doi/full/10.1108/09534810410554524
+
+_Respondents with a high level of occupational satisfaction worked more hours per week than those with a low level of occupational satisfaction. The same can be stated of self‐employed versus salaried workers. On the other hand, people with a high level of family centrality worked few hours per week than those with a low level of family centrality. The same was revealed with people who defined an activity as work if “you do it at a certain time,” compared with those who did not define it thus. No significant difference in weekly work hours was found between respondents with a high level of leisure centrality and those with a low level of leisure centrality. A one‐way ANOVA revealed a significant effect for religiosity: secular people worked more hours per week than non‐secular people (religious and those with a loose contact with religion)._
+
+Link: https://onlinelibrary.wiley.com/doi/10.1111/jabr.12144
+
+_It (workaholism) is typically characterized as an addiction and defined as the compulsive tendency to work excessively hard._
+
 
 ### Lifestyle Patterns
 * Many work long hours weekly
