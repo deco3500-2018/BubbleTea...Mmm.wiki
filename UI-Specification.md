@@ -4,7 +4,15 @@
 
 **Design Style:** Flat design
 
-**Colour Palette*
+**Font Styles**
+* Bold for headings
+* Regular for text
+* Subtitle (smaller size and in a muted shade) for content that works as 'guiding text'
+* Italics for sub-headings or any text that requires emphasis
+
+**Font Family**: No specified font family currently selected. However, default font uses a sans serif style which is preferred by the team. 
+
+**Colour Palette**
 ![](https://i.imgur.com/ozBwSxE.png)
 
 The four main colour shades for each colour scheme are highlight, midtone, shadow and accent. While highlight, midtone and shadow are usually derived from the same colour but in different shades/ tones/ brightness or darkness. The 3 shades will be used consistently in the layout design and based on the importance of each feature, it will be applied with the different colours. It can be seen from our initial layout design below. 
