@@ -16,7 +16,7 @@ Source: https://www.sciencedirect.com/science/article/pii/S2213058614000072
 ### Mild Workaholic
 
 ## Personas
-After conducting user interviews and analysing the data, Bubble Tea...Mmm has categorised the main target users in to 2 groups and made 2 personas. In order to create a user-centred system, Bubble Tea...Mmm has created 2 different personas that would be our target users. 2
+After conducting user interviews and analysing the data, Bubble Tea...Mmm has categorised the main target users into 2 groups and made 2 personas. In order to create a user-centred system, Bubble Tea...Mmm has created 2 different personas that would be our target users. 2
 
 ### Persona 1:
 William represents workaholics who do not have a lot of free time but still want to find ways to enrich his personal life. He is usually free after business hours so it is hard to participate in many activities. 
@@ -26,3 +26,20 @@ William represents workaholics who do not have a lot of free time but still want
 ### Persona 2:
 Susan represents younger target audiences who have a tight and stranger timetable due to many jobs and university work. However, Susan is still looking for some new hobbies to enrich her lifestyle. 
 ![](https://i.imgur.com/eN1j6e4.png)
+
+## Scenarios: 
+### Looking for a new recommendation a user has never tried before. 
+1. William just got back from a long day working in his office. 
+2. He wants to make a simple dinner and a simple dessert; however, he does not have any clue on where to for a simple meal in just 30 minutes 
+3. He heard his friends recommended "In the moment" as a tool to give recommendation fits into workaholics' limited free time frame and all the recommendation are really at low barrier entry 
+4. He decided to give it a try and download it from the app store.
+5. He selected "Food" as his interest, 30 minutes and "Feel like cooking at the moment" 
+6. A few results appeared and he managed to choose a recipe from it 
+
+### Looking for a social event that is near a user' location
+1. Susan just finished for university classes and felt really tired
+2. Susan wanted to look for an indoor activity that can help her to rehabilitate from such a long day but doesn't really travel a long day 
+3. She logged in "In the moment" and allowed getting users' location 
+4. She chose "Lifestyle" events as her interest
+5. She decided to choose "In-door activities" as "What she feels like doing at the moment?"
+6. The result showed that there is a yoga in the building next to her and she decided to give it try 
