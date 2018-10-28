@@ -1,10 +1,34 @@
 # Front-end
 
-## Activity recommendation pages
-## Re-doing login/register page to have form fields instead of just underbar (hard to see)
-## Finalising footer bar
-## Hard coding sample user profile - test login will happen with this profile.
+## Activity Recommendation Pages
+### Activity Recommendation - Carousel
+Using a card format to represent each activity. These cards are wrapped inside a carousel so users can swipe back and forth between the recommendations easily. 
 
+Code-wise, each card's content is wrapped inside a `ons-carousel-item` tag to mark all the components that are meant to go inside the card as an individual collective. The cards are then wrapped inside a `ons-carousel`. PHP script has been used to echo the carousel-item so that individual cards populated with information echo'd from the database are generated dynamically. 
+
+### Activity Recommendation - Specific
+
+The activity recommendation card for a specific activity used to look like this, however it was decided that having a slider range for people to indicate how much they liked/disliked the activity was too confusing because it does not serve any 'real' function that immediately benefits the user. 
+
+![old](https://i.imgur.com/Bg2UsU6l.png)
+
+Hence, the design was updated to contain just the required info. As there are two types of pages (directional and instructional), they each have a different design. 
+
+![new](https://i.imgur.com/isJ4kTK.png)
+
+## Login Redesign
+As it was decided that instead of requiring users to create an account to login, it would be much more user-friendly to have them enter their name and hit login. This is because having lower entry requirements makes people more receptive to using the app as less things are being required of them. 
+
+So, the register page was scrapped and the login was redesigned to only ask the user for their name. Previously, the design of the login screen featured the use of input fields in an underbar style however against the gradient background it is actually very hard to see. Therefore, the input field was changed to a white box that could easily be seen. 
+
+The newly designed login page looks like:
+
+![](https://i.imgur.com/zCsSpcpl.png)
+
+## Finalising Footer Bar
+For a while it was unsure whether or not the app should include a footer bar as we weren't sure exactly what sections would be included in there. However, it was decided that instead of featuring the 'Start' button for the recommendation process on the home page, it could be included in the footer bar as it is global. As we wanted to keep the 'Start' button in the middle, we opted to go with a 3-button footer bar. If a footer bar was going to be put in place, it would only be natural to include a button to take the user back to the home screen. For the last button, we decided to have an explore page to add a more depth to the application and so that would be the last button on the footer. The footer bar is the main and only navigation element in the application. 
+
+![footer](https://i.imgur.com/IRpXP7B.png)
 
 
 # Back-end
