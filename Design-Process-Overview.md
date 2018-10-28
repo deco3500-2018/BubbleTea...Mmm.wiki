@@ -11,7 +11,45 @@
 2. Final, proof of concept prototype as exhibited in the Week 13 showcase: https://inthemoment.uqcloud.net/ 
 
 ### Deployment & Instructions
-These instructions are for the proof of concept prototype that is accessible through the following URL: https://inthemoment.uqcloud.net/ 
+#### Deployment Instructions (Going Live)
+These instructions are written for a UQ-based deployment, and have been condensed to cover just the main steps required. The full deployment guide (including instructions for external deployment on external servers) can be read in the [detailed deployment and installation guide in our readme.md page](https://github.com/deco3500-2018/BubbleTea...Mmm#deployment--installation-guide)
+
+With a valid UQ account, In the Moment can be deployed through UQ cloud. 
+1. A web project zone will need to be set up ([follow these instructions](https://help.eait.uq.edu.au/smartos/)) 
+2. The source code needs to be transferred to the zone via FTP software like Filezilla. 
+3. Import the inthemoment.sql file to phpmyadmin dashboard on the UQ zone you had just set up. (Note please change the start.php to your phpmyadmin account)
+
+**Important app viewing instructions** - In the Moment is designed to be a mobile application and has not yet been optimised for PC viewing, for the best experience please view the app on mobile.
+
+
+#### Walkthrough
+These usage instructions are for the proof of concept prototype that is accessible through the following URL: https://inthemoment.uqcloud.net/ 
+
+1. UQ Signin - first enter your UQ login details in order to get access to the rest of the application’s pages. 
+
+2. Login - Enter your name and submit to be logged into the app. 
+
+3. Tutorial - a tutorial introducing users to the process they will follow when using the application’s recommendation system. 
+
+4. Persona Selection - Select a persona that best represents you. 
+
+5. Interest Selection - The interest selection page the last step of the setup process and users are presented with a number of dynamically generated ‘interest’ boxes. You are allowed to choose between minimum one to all the displayed options. 
+
+7. Start - to start the recommendation process, you will need to first tap on the blue start button located in the middle of the footer bar. 
+
+8. Input time - After inputting a number the user will be taken to a second page which asks them to select activity categories that interests them. 
+
+9. Select activity categories - this page shows you various activity categories that you can select, depending on what you feel like doing. The category selection allows you to select more than one category.
+
+10. Browse through provided options - the system will compile a pool of recommendations to present to the user in a card format. You will be able to swipe through these cards and select an activity that interests you.
+
+11. Viewing selected option - the user will be shown a card containing information for their selected activity. 
+
+12. Time tracker - The graph on the homepage will adjust the appropriate column to reflect the increased free time you has spent. 
+
+14. Account (Logout) - This page has a logout button at the bottom for users to click in order to log themselves out of the app. (Note: Once you had signed out, the app will not store your previous username, interest etc. Therefore if you go back to the app, you have to go through the whole process of setting up a persona, interest etc.)
+
+To read the full walkthrough of how to use In the Moment, please refer to the [walkthrough section in the readme.md page](https://github.com/deco3500-2018/BubbleTea...Mmm#using-the-application-walkthrough).
 
 ## Project Summary
 Workaholics are identified as time-poor. They spend long periods of time working and have minimal time for leisure and recreational activities in their lives. 
