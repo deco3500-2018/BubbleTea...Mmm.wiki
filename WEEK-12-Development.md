@@ -1,5 +1,10 @@
 # Front-end
 
+## Activity recommendation pages
+## Re-doing login/register page to have form fields instead of just underbar (hard to see)
+## Finalising footer bar
+## Hard coding sample user profile - test login will happen with this profile.
+
 
 
 # Back-end
