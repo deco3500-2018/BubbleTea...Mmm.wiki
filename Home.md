@@ -69,12 +69,10 @@
       - Activity recommendation pages
       - Re-doing login/register page to have form fields instead of just underbar (hard to see)
       - Finalising footer bar
-      - Hard coding sample user profile - test login will happen with this profile.
    - Back end
 
 **Week 13**
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design)
-    - Persona/ interest + category design
     - Poster + workflow design
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Development)
     - Front-end
