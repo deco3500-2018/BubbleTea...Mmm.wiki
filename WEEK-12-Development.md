@@ -40,7 +40,7 @@ With our current design, all recommendations and personas will be stored within 
 ![](https://i.imgur.com/WDsIMW0.png)
 Working from the initial schema we had developed, some minor changes had been made so that there are more relationships between each entity. In particular, adding a table called interest and category so that for each recommendation added to the recommendation table there is corresponding category and interest within the parent table. 
 
-Furthermore, in order to ensure that the recommendation is personalised to the fullness, additional filtering is added to the SQL query to ensure to take consideration the current hour (date(H)) and the time take to complete or go to the activity. (the time you have right now $_SESSION['time'])
+Furthermore, in order to ensure that the recommendation is personalised to the fullness, additional filtering is added to the SQL query to ensure to take consideration the appropriate time to do the activity (your current hour date(H)) and the time take to complete or go to the activity. (the time you have right now $_SESSION['time'])
 
 ```
 date_default_timezone_set('Australia/Brisbane');
