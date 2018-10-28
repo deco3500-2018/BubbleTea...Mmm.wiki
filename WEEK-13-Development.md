@@ -30,14 +30,17 @@ So now the Account page looks like this. As can be seen from the image, there is
 # Back-end
 
 ## Populating the Database
-The database needed to cover a wide area. 
-1. Each interest category needed to have at least one of each category selection. This was the database needed to always give a recommendation, regardless of what the user chooses. 
+The database had a list of criteria it needed to fulfill:
 
-2. Each recommendation needed to take into account the user's current time. For example, the system cannot recommend the user to go bird watching, if the time is 11 pm at night. This ensures that the recommendation is dynamic based on the user.
+1. Each interest category needed to have at least one of each category selection. This was because the database needed to always give a recommendation, regardless of what the user chooses. 
+
+2. Each recommendation had a time range in which the activity/event is appropriate to start/end. As the system takes into account the user's current time, we had to ensure that the recommendation was suitable for the user at that time. For example, the system cannot recommend the user to go bird watching, if the time is 11 pm at night. This ensures that the recommendation is dynamic based on the user.
  
 3. As the user has to input their amount of free time they have, the system has to ensure that the recommendation always has to be, at most, less than their given time. This time frame also needs to take into account their travel time to the event. In designing this database, we made the assumption that the user has a vehicle to travel.  
 
-4. The database needed to be populated enough so that, regardless of the time and location, would always give an activity or event, based on their interest
+4. The database needed to be populated enough so that, regardless of the time and location, would always give an activity or event, based on their interest/s.
+
+The database needed to be populated enough so that each criteria was met. Each recommendation needed to have appropriate time range, travel time and location. This led to a lot of research being done to ensure that each recommendation was correct to get the simulated experience for the user. Multiple revisions of the database was needed to ensure that all criteria was met. 
 
 ## Specific activity information + map
 In order to ensure In the Moment has both place and activity recommendation, there is two main type of recommendation page to display it.
