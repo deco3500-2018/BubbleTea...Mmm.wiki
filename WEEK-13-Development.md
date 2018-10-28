@@ -1,4 +1,31 @@
 # Front-end
+## Designing the Explore Page
+Secondary pages that makes the application feel more complete in use were added in so that the prototype feels more interactive and realistic, and less like a purpose-built prototype with only bare-bones features. 
+
+One of the pages that was built is the 'Explore' page, which is for users to visit if they just wish to browse through activities without wanting to go through the entire recommendation process. 
+
+![explore](https://i.imgur.com/qxG3EnNl.png)
+
+As can be seen from the image above, the Explore page is split into 3 distinct elements: 
+1. The search bar
+2. A 'For you' section
+3. A 'Popular activities' section
+
+The _search bar_ is there to allow users to search for activities that they might wish to know more about by themselves. Whilst the current prototype does not have the search function actually working (so users are able to input text into the search field but the code does not support 'searching'), the plan is that a further developed version of the application would be able to let users search for activities by keywords. 
+
+The 'For you' section shows a selection of 3 different activities (currently hardcoded to persona #3's recommendation pool) that should be dynamic to the persona that the user has selected. It is there just to offer users an 'easy browsing' option, in case they they would like to just explore what's out there instead of going through the whole recommendation process. This section offers a casual, much less curated selection of activities. 
+
+The 'Popular activities' section shows the top 6 trending activities that other users are currently into. The intention is that these 'top 6' are listed so the user can see what else is interesting and may even find something they like. It offers a casual and un-intrusive way to let users browse and try new things that might be out of their interest/comfort zone. 
+
+## General styling
+Other than making the Explore page, Week 13 was generally dedicated to cleaning up the styling of the other pages to make sure that the presentation and UI of each page is consistent. Particularly for the Account page and Explore page, which are secondary pages, it is very important to make sure that the UI styling is consistent as it contributes towards a more cohesive user experience. 
+
+For the 'Account' page, originally the interests that are associated with the selected persona were planned to be displayed in a tag cloud format. However, Onsen-UI doesn't have a component that would allow for the creation of a tag cloud element without reliance on other frameworks (i.e. just pure CSS+JS). Therefore, the tag cloud idea went through a re-think and it was decided that a list format would also be a good option as we can integrate a 'checkable' nature into the list component. 
+
+![account](https://i.imgur.com/UNnHLDAl.png)
+
+So now the Account page looks like this. As can be seen from the image, there is a list that displays different interest areas. Ideally the list items should be able to be checked/unchecked by the user if they wish to add/remove interest areas. However, currently the list is static and any 'un-checks' will not result in any update to the database. 
+ 
 
 # Back-end
 
