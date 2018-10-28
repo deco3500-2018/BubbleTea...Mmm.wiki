@@ -1,7 +1,14 @@
 ## Poster & Additional Materials
+### Poster
+![](https://i.imgur.com/SmgMp6P.png )
+
+### Brochure
+![](https://i.imgur.com/MgmKCYp.png )
 
 ## Prototype-related
 ### Prototype Links
+1. XD prototype used for the user testing in Week 11: https://xd.adobe.com/view/a2871615-a105-4196-4a13-d6d34a3d3823-d4b6/
+2. Final, proof of concept prototype as exhibited in the Week 13 showcase: https://inthemoment.uqcloud.net/ 
 
 ### Deployment & Instructions
 These instructions are for the proof of concept prototype that is accessible through the following URL: https://inthemoment.uqcloud.net/ 
