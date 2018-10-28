@@ -1,26 +1,8 @@
 # Front-end
 
 # Back-end
-## Designing the Database
-The database needed to be filled with various kinds of events and activities. These activities/events needed to suit a vast audience with various interests and hobbies. 
 
-Firstly, a selected number of interest categories were chosen. These interest categories were designed to be quite broad so that everyone would have an interest in at least one of these categories.  The interest table included:
-* Music
-* Art
-* Fitness
-* Cooking
-* Food
-* Animals
-
-
-A second table needed to be made to ask the user what they felt like doing today. These categories were mostly designed for the user to go out and experience the world around them. This was because we wanted to give our users to opportunity to socialize with others while giving them an activity/event they enjoy. This category selection included:
-* Outdoor
-* Events
-* Food
-* Drink
-* At home activities
-
-# Populating the Database
+## Populating the Database
 The database needed to cover a wide area. 
 1. Each interest category needed to have at least one of each category selection. This was the database needed to always give a recommendation, regardless of what the user chooses. 
 
