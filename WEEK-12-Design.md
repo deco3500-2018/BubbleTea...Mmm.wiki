@@ -31,7 +31,12 @@ Answer: For mobile, the recommendation should also consider user's location. As 
 
 One thing issue with our current design is the linear workflow, the user cannot do much aside from input their free time and getting the recommendation. Rather than throwing our original design completely, the team decided to incorporate back the explore functionality for the user to search for specific event and activities without much consideration on their current time and location.
 
-Answer: Fully mock all the explore functionality to just have the rough interface. This decision is made as this is not an essential part of the app but should be still included so that user can see there is another function of the app aside from just providing personalised recommendation. 
- 
+Answer: Fully mock all the explore functionality to just have the rough interface. This decision is made as this is not an essential part of the app but should be still included so that user can see there is another function of the app aside from just providing a personalised recommendation. 
 
+# Updating UI layout
+![](https://i.imgur.com/oXcSy9Z.png)
+Based on our decision to mock some aspects of the app, the UI has also been redesigned in consideration with our changed and feedback gathered from the previous user testing. 
+
+Below are some descriptions and justifications on the major changes:
+- Remove the time input at the start and redesign the registration to the app to a simple name input form. Then they have to go through the process of choosing a persona, selecting interests in replacement unnecessary facebook login.  
 
