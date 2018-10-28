@@ -1,5 +1,7 @@
 **Zone:** https://inthemoment.uqcloud.net/
 
+***
+
 ## Key Pages
 * [Project Proposal](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
 * [Design Process Overview](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Design-Process-Overview)
@@ -7,6 +9,8 @@
 ## Specifications
 * [Technical Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Technical-Spec-Sheet)
 * [UI Specification](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/UI-Specification)
+
+***
 
 ## Progress Documentation
 **Week 8**
@@ -57,16 +61,32 @@
    - Building initial pages - login, register and refine index. 
 
 **Week 12**
-- [Design]()
+- [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-12-Design)
    - Deciding mocked vs. fully coded components
    - Updating layout
-- [UX]()
-   - User Testing
-- [Development]()
+- [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-12-Development)
    - Front end
       - Activity recommendation pages
       - Re-doing login/register page to have form fields instead of just underbar (hard to see)
       - Finalising footer bar
       - Hard coding sample user profile - test login will happen with this profile.
    - Back end
+
+**Week 13**
+- [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design)
+    - Persona/ interest + category design
+    - Poster + workflow design
+- [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Development)
+    - Front-end
+        - General styling
+        - Explore page + account page
+    - Back-end
+        - Populating data into database
+        - Specific activity information + map
+        - Use of ajax than form
+        - Time tracker update
+- [Showcase](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Showcase)
+    - Result + feedback
+    - Reflection
+
   
