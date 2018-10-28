@@ -38,5 +38,7 @@ Answer: Fully mock all the explore functionality to just have the rough interfac
 Based on our decision to mock some aspects of the app, the UI has also been redesigned in consideration with our changed and feedback gathered from the previous user testing. 
 
 Below are some descriptions and justifications on the major changes:
-- Remove the time input at the start and redesign the registration to the app to a simple name input form. Then they have to go through the process of choosing a persona, selecting interests in replacement unnecessary facebook login.  
-
+- Remove the time input at the start and redesign the registration to the app to a simple name input form. Then they have to go through the process of choosing a persona, selecting interests in replacement of facebook login.
+- Changing the home page to include an icon that represents the current user's state based on how much free time the app had collected. It is included as the result of user testing revealed that the user didn't recognise the index page as a home page so having more personalised element will help to further emphasise the home as the dashboard of their free time. 
+- Removing the specific or random activity selection as result from the user testing suggested that the user didn't see the difference between specific and random as the app still present a list of categories no matter what they chose. 
+- Additional of an explore and profile page to make the app look more complete with different areas you can go to other than just building a recommendation.
