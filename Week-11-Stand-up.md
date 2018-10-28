@@ -7,7 +7,8 @@ Link to page:https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-UX
 ## Data scraping: 
 Report on how to use the data scraping in our application and where do we use it.  
 
-## “Mobile and Social” elements in the application: mobile is the platform to get user's location to give recommendation and social comes from users' interest from different social media and to compare between different users using the application
+## “Mobile and Social” elements in the application: 
+Mobile is the platform to get user's location to give recommendation and social comes from users' interest from different social media and to compare between different users using the application
 
 ## Design updates: 
 Trying different layout for the application to see which one create a better visualisation for the application. Furthermore, we also did user testing with different layout design to see which one our target users prefer. 
