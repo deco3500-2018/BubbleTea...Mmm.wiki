@@ -8,7 +8,7 @@ Ultimately, the user's felt "incomplete" after finalizing their activity/event. 
 
 **2. Further expand on the map feature.**
 
-The details on the map was quite limited. The map currently just shows a simple path to get to the destination. Adding in further details such as walking distance or event closing time could prove useful to the user. 
+The details on the map was quite limited. The map currently just shows a simple path to get to the destination. Adding in further details such as walking distance, different transport times or event closing time could prove useful to the user. 
 
 **3. Free time must be greater than 10 minutes**
 
