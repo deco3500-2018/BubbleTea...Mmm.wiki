@@ -1,6 +1,10 @@
 ## Research on Workaholism 
 
+Below are some key papers we found interesting that provided some insights on workaholism. Deailed analysis on each of the papers had not been conducted as many gave some background understanding on the nature of workahlic but not been used to  inform any specific parts of our design for "In the Moment".
+
 ### Impact of Workaholism
+
+ ## 
 https://www.tandfonline.com/doi/abs/10.1080/10887150802371781
 https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291099-1700%28200001%2916%3A1%3C11%3A%3AAID-SMI825%3E3.0.CO%3B2-U
 
