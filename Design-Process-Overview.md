@@ -68,10 +68,12 @@ When the individual has some free time, they can use the app to be recommended a
 ### Initial Idea
 
 We started with an initial idea that embodied most of the functionalities, in particular personalised event and lifestyle recommendation, as described on our proposal and research. The design was primary inspired by other existing solutions, such as Eventbrite and Facebook Local. This initial idea is described in the project proposal document, which can be found [here](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
+![](https://i.imgur.com/WssceYf.png)
 
 ### Evolution of Idea
 
 In the Moment underwent various changes during the development based on feedback gathered from user research, testing and stand-ups. These changes were made to improve the usability and user experience of the application because it was very difficult to pin down a way in which the recommendation process could be put forward to the user so that it didn't come across to them as cumbersome. 
+![](https://i.imgur.com/2Yj5Xsi.png)
 
 #### Initial Refinement
 
@@ -79,15 +81,18 @@ After a rough design of the app has completed, the team conducted a face-to-face
 
 * Additional of a time management system (free time v.s. Work time tracker)
 * Low Barrier of Entry of all the activities and recommendations
+![](https://i.imgur.com/gMZFuks.png)
 
 #### Week 9 Stand-up
 
 The team received valuable feedback from the stand-ups. The design of the app didn't feel unique or introduce any new features aside from personalised recommendations. With existing solutions already providing these features, our app needed to be more distinct. From this, the design had undergone a major change in shifting from creating an event/ lifestyle search application to focus more on personalised, “in the moment” lifestyle recommendations. (i.e. pushing recommendation based how much free time you have currently). This led to giving recommendations based on your time rather than just your interests. 
 
+![](https://i.imgur.com/Ssp6tLR.png)
 
 #### Week 11 Stand-up
 
 The main feedback received from the stand-up was that the new direction we are going for is interesting but can be further improved. Two important issues that the tutors had raised was how does social and mobile fits into our current design? Is there enough time (2 weeks) to finish all the functionalities that we proposed? Our solution was to consider how much free time user currently have while incorporating the user location. Is it possible for them to travel or complete the activity based on the free time they have? (e.g if the user is at UQ and only have 10 minutes of free time, the app will only recommend activity and places near UQ, not in the city) Due to the oncoming deadline before the showcase,  the team decided to code the main functionalities (e.g providing a personalised recommendation based on their interest, location, time) and mock all the other less essential features. (e.g exploring all possible recommendations available in the app, user/ social media login, register)
+![](https://i.imgur.com/eJP7daU.png)
 
 #### Final Refinements
 
