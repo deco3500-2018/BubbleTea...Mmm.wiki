@@ -68,16 +68,25 @@ When the individual has some free time, they can use the app to be recommended a
 
 ## Poster Design
 
+
 ## Roles
 
-**Kaira Wong**
-- Project manager, research, primary front-end dev
+**Kaira Wong**  |  @kaira-w
 
-**Tina Yao**
-- Research, primary backend dev (database and code)
+_Project manager, UX researcher, primary front-end dev_
 
-**Damian Leung**
-- Backend dev, database  
+As the primary front-end developer, I was responsible for building the front-end of In the Moment. As project manager, mainly responsible for overseeing the project as a whole to make sure that things are running smoothly for the team and that deliverables are handled appropriately. As a UX researcher, I was responsible for approaching our target audience and working with them to learn more about what workaholism is and what it means for them in their day to day life. Documentation of design iterations, user research and general work progress was also part of my duties in the team. 
 
-**Florence Pham**
-- UI and graphics designer
+
+**Tina Yao**  |  @TingYao3
+
+_Research, primary backend dev (database and code)_
+
+
+**Damian Leung**  |  @Damian-L
+
+_Backend dev, database _ 
+
+**Florence Pham**  |  @Hoapham97 
+
+_UI and graphics designer_
