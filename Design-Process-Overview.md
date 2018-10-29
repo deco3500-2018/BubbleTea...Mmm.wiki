@@ -38,21 +38,21 @@ These usage instructions are for the proof of concept prototype that is accessib
 
 4. Persona Selection - Select a persona that best represents you. 
 
-5. Interest Selection - The interest selection page the last step of the setup process and users are presented with a number of dynamically generated ‘interest’ boxes. You are allowed to choose between minimum one to all the displayed options. 
+5. Interest Selection - the last step of the setup process that represents a number of dynamically generated ‘interest’ boxes. You may choose more than one option. 
 
-7. Start - to start the recommendation process, you will need to first tap on the blue start button located in the middle of the footer bar. 
+7. Start - tap on the blue start button located in the middle of the footer bar. 
 
-8. Input time - After inputting a number the user will be taken to a second page which asks them to select activity categories that interests them. 
+8. Input time - Input the number of minutes of free time 
 
-9. Select activity categories - this page shows you various activity categories that you can select, depending on what you feel like doing. The category selection allows you to select more than one category.
+9. Select activity categories - Select the activities you currently feel like doing
 
 10. Browse through provided options - the system will compile a pool of recommendations to present to the user in a card format. You will be able to swipe through these cards and select an activity that interests you.
 
 11. Viewing selected option - the user will be shown a card containing information for their selected activity. 
 
-12. Time tracker - The graph on the homepage will adjust the appropriate column to reflect the increased free time you has spent. 
+12. Time tracker - The graph on the homepage will adjust the appropriate column to reflect the increased free time you have spent. 
 
-14. Account (Logout) - This page has a logout button at the bottom for users to click in order to log themselves out of the app. (Note: Once you had signed out, the app will not store your previous username, interest etc. Therefore if you go back to the app, you have to go through the whole process of setting up a persona, interest etc.)
+14. Account (Logout) - This page has a logout button at the bottom for users to click in order to log themselves out of the app. (Note: Once you had signed out, the app will not store details and you will have to set up your account again)
 
 To read the full walkthrough of how to use In the Moment, please refer to the [walkthrough section in the readme.md page](https://github.com/deco3500-2018/BubbleTea...Mmm#using-the-application-walkthrough).
 
