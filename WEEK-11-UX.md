@@ -19,13 +19,13 @@ https://xd.adobe.com/view/a2871615-a105-4196-4a13-d6d34a3d3823-d4b6/
 
 This link is the current prototype for "In the Moment", it has the basic layout of the app. However, the colour and design still need more refinement and user testing to come up with a final layout. 
 
-**** Task rundown:
+**Task rundown:**
 
 Because this prototype is created in Adobe XD, it consists of different images and has a basic interaction like click and move to another page. 
 
 The user testing began with some general questions about the tester: name, age, occupation and especially the amount of free time and free time. After that, we would explain the idea to the user and let the user explore the prototype by themselves. 
 
-**** Feedback from user
+**Feedback from user**
 
 - Positive:
 
