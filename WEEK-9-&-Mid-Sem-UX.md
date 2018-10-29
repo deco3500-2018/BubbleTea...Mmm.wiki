@@ -25,7 +25,7 @@ Below are some example scenarios we detailed in our proposal:
 
 ------------------------------------
 
-Below are two scenarios of the final design of 'In the Moment', note how it evolved and differed from our initial proposal.
+Below are two scenarios based on our final design of 'In the Moment', note how it evolved and differed from our initial proposal.
 
 ### Looking for a new recommendation a user has never tried before. 
 1. William just got back from a long day working in his office. 
