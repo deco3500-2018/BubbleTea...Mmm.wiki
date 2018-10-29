@@ -40,12 +40,14 @@
    - Personas
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-9-&-Mid-Sem-Development)
    - Implementing basic data scraping from Eventbrite
+- [Stand up](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Week-9-Stand-up)
+   - Feedback and reflection
 
 **Week 10**
 - [Research](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Research)
-   - Areas for Improvement
+   - Design layout and interface design research
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Design)
-   - UI Variations
+   - UI revision based on feedback recieved
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-10-Development)
    - Index page
    - Set up database
@@ -59,6 +61,8 @@
 - [Development](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-Development)
    - Facebook API
    - Building initial pages - login, register and refine index. 
+- [Stand up](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-11-Stand-up)
+   - Feedback and reflection
 
 **Week 12**
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-12-Design)
@@ -70,6 +74,10 @@
       - Re-doing login/register page to have form fields instead of just underbar (hard to see)
       - Finalising footer bar
    - Back end
+      - PHP dynamic element Creation
+      - Session storage
+      - Initial Database design + Recommendation generation process
+      - Database + Recommendation generation refinement and finalisation
 
 **Week 13**
 - [Design](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design)
@@ -80,7 +88,6 @@
         - Explore page + account page
     - Back-end
         - Populating data into database
-        - Specific activity information + map
         - Use of ajax than form
         - Time tracker update
 - [Showcase](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Showcase)
