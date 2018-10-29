@@ -70,7 +70,7 @@ In the Moment underwent various changes during the development based on feedback
 
 #### Initial Refinement
 
-After a rough design of the app has completed, the team conducted a [face-to-face user research with workaholics](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-8---Research) to further understand their needs and requirements. In particular, the result of the research highlighted various possible addition of the app, the team has incorporated into our next iterations of the app. This includes:
+After a rough design of the app has completed, the team conducted a face-to-face user research with workaholics (https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-8---Research) to further understand their needs and requirements. In particular, the result of the research highlighted various possible addition of the app, the team has incorporated into our next iterations of the app. This includes:
 
 * Additional of a time management system (free time v.s. Work time tracker)
 * Low Barrier of Entry of all the activities and recommendations
@@ -117,10 +117,14 @@ As the primary front-end developer, I was responsible for building the front-end
 
 _Research, primary backend dev (database and code)_
 
+As the primary backend dev, I was mainly responsible for researching  and building all of the back-end functionalities of In the Moment. In addition to the back-end development, I also helped with revising the prototype based on feedback gathered from the user testing and standups. 
+
 
 **Damian Leung**  |  @Damian-L
 
 _Backend dev, database _ 
+
+As the backend database developer, i was primarily responsible for building the entries in the database. This included building various personas, events and recommendations. My job was to ensure that the user would always get various sets of recommendations depending on their interest/category selection. I researched into specific details of each recommendation and populated the database with appropriate data. Rigorous testing was involved in ensuring that the database was outputting a wide selection of recommendations. 
 
 **Florence Pham**  |  @Hoapham97 
 
