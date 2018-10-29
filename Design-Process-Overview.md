@@ -67,7 +67,7 @@ When the individual has some free time, they can use the app to be recommended a
 ## Design Process
 Overview of design process
 
-![](https://i.imgur.com/9OcqG78.png)
+
 
 ## Poster Design
 
