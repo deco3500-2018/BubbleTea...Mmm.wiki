@@ -16,6 +16,10 @@ Hence, the design was updated to contain just the required info. As there are tw
 
 ![new](https://i.imgur.com/isJ4kTK.png)
 
+Both display detail of the recommendation retrieved from the database:
+- For places: Retrieve the latitude and longitude of the place, display it on a map (using google map API) with the rough direction on how to get to it from user's current location. (Hard coded the start location at UQ and uses google's direction service)
+- For activities: Retrieve the title and description of the activity and display three links for instructions on how to complete it.
+
 ## Login Redesign
 As it was decided that instead of requiring users to create an account to login, it would be much more user-friendly to have them enter their name and hit login. This is because having lower entry requirements makes people more receptive to using the app as less things are being required of them. 
 
