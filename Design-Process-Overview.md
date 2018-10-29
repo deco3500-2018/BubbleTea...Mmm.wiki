@@ -65,6 +65,9 @@ Workaholics are time-poor individuals, spending long periods of time with little
 When the individual has some free time, they can use the app to be recommended an activity to complete. This gives them a quick suggestion of an activity/event they can accomplish during this free time. The idea is to use the user’s location as a way of giving them an activity. This ensures that different recommendation choices would be given, based on where they are. The app is specifically designed to be mobile, ensuring that the user can use the app anywhere, at any time.  
 
 ## Design Process
+Overview of design process
+
+![](https://i.imgur.com/9OcqG78.png)
 
 ## Poster Design
 
