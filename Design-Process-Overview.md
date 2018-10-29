@@ -1,22 +1,22 @@
-## Poster & Additional Materials
+# Poster & Additional Materials
 The main exhibition material is the informative poster where it describes every aspect of that application such as form of solution, problem space, target audience and working process. The design went through many iterations to come up with the final design. The informative poster design for “In The Moment" is a combination of information, data and visual elements. The colour scheme is not exactly the same as the logo design, however, it is the variation of those 2 main colours in the logo design. The poster design went through quite a few iterations in terms of visual layout design and constructing information. For more information about the poster design, please click the link below for more details. 
 
 Link: https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design
 
-### Poster
+## Poster
 
 ![](https://i.imgur.com/SmgMp6P.png )
 
-### Brochure
+## Brochure
 ![](https://i.imgur.com/MgmKCYp.png )
 
-## Prototype-related
-### Prototype Links
+# Prototype-related
+## Prototype Links
 1. XD prototype used for the user testing in Week 11: https://xd.adobe.com/view/a2871615-a105-4196-4a13-d6d34a3d3823-d4b6/
 2. Final, proof of concept prototype as exhibited in the Week 13 showcase: https://inthemoment.uqcloud.net/ 
 
-### Deployment & Instructions
-#### Deployment Instructions (Going Live)
+## Deployment & Instructions
+### Deployment Instructions (Going Live)
 These instructions are written for a UQ-based deployment, and have been condensed to cover just the main steps required. The full deployment guide (including instructions for external deployment on external servers) can be read in the [detailed deployment and installation guide in our readme.md page](https://github.com/deco3500-2018/BubbleTea...Mmm#deployment--installation-guide)
 
 With a valid UQ account, In the Moment can be deployed through UQ cloud. 
@@ -27,7 +27,7 @@ With a valid UQ account, In the Moment can be deployed through UQ cloud.
 **Important app viewing instructions** - In the Moment is designed to be a mobile application and has not yet been optimised for PC viewing, for the best experience please view the app on mobile.
 
 
-#### Walkthrough
+### Walkthrough
 These usage instructions are for the proof of concept prototype that is accessible through the following URL: https://inthemoment.uqcloud.net/ 
 
 1. UQ Signin - first enter your UQ login details in order to get access to the rest of the application’s pages. 
@@ -56,16 +56,16 @@ These usage instructions are for the proof of concept prototype that is accessib
 
 To read the full walkthrough of how to use In the Moment, please refer to the [walkthrough section in the readme.md page](https://github.com/deco3500-2018/BubbleTea...Mmm#using-the-application-walkthrough).
 
-## Project Summary
+# Project Summary
 Workaholics are time-poor individuals, spending long periods of time with little time for recreational activities. This prolonged working time can have detrimental health effect on the individual. Our research suggests that recreational activities contribute to improved health and well-being. The project encourages workaholics to take part in recreational activities, to put their mind off work. 
 
 When the individual has some free time, they can use the app to be recommended an personalised activity to complete. This gives them a quick suggestion of an activity/event they can accomplish during this free time. The idea is to use the user’s location as a way of giving them an activity. This ensures that different recommendation choices would be given, based on where they are. The app is specifically designed to be mobile, ensuring that the user can use the app anywhere, at any time.  
 
-## Design Process
-#### Overview of Design Process
+# Design Process
+## Overview of Design Process
 ![](https://i.imgur.com/9OcqG78.png)
 
-#### Initial Idea
+### Initial Idea
 
 We started with an initial idea that embodied most of the functionalities, in particular personalised event and lifestyle recommendation, as described on our proposal and research. The design was primary inspired by other existing solutions, such as Eventbrite and Facebook Local. This initial idea is described in the project proposal document, which can be found [here](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
 
@@ -82,12 +82,12 @@ After a rough design of the app has completed, the team conducted a face-to-face
 
 #### Week 9 Stand-up
 
-The team received valuable feedback from the stand-ups. The design of the app didn't feel unique or introduce any new features aside from personalised recommendations. With existing solutions already providing these features, our app needed to be more distinct. From this the design had underwent a major change in shifting from creating a event/ lifestyle search application to focus more on personalised, “in the moment” lifestyle recommendations. (i.e. pushing recommendation based how much free time you have currently). This led to giving recommendations based on your time rather than just your interests. 
+The team received valuable feedback from the stand-ups. The design of the app didn't feel unique or introduce any new features aside from personalised recommendations. With existing solutions already providing these features, our app needed to be more distinct. From this, the design had undergone a major change in shifting from creating an event/ lifestyle search application to focus more on personalised, “in the moment” lifestyle recommendations. (i.e. pushing recommendation based how much free time you have currently). This led to giving recommendations based on your time rather than just your interests. 
 
 
 #### Week 11 Stand-up
 
-The main feedback received from the stand-up was that the new direction we are going for is interesting but can be further improved. Two important issues that the tutors had raised was how does social and mobile fits into our current design? Is there enough time (2 weeks) to finish all the functionalities that we proposed? Our solution was to consider how much free time user currently have, while incorporating the user location. Is it possible for them to travel or complete the activity based on the free time they have? (e.g if the user is at UQ and only have 10 minutes of free time, the app will only recommend activity and places near UQ, not in the city) Due to the oncoming deadline before the showcase,  the team decided to code the main functionalities (e.g providing personalised recommendation based on their interest, location, time) and mock all the other less essential features. (e.g exploring all possible recommendations available in the app, user/ social media login, register)
+The main feedback received from the stand-up was that the new direction we are going for is interesting but can be further improved. Two important issues that the tutors had raised was how does social and mobile fits into our current design? Is there enough time (2 weeks) to finish all the functionalities that we proposed? Our solution was to consider how much free time user currently have while incorporating the user location. Is it possible for them to travel or complete the activity based on the free time they have? (e.g if the user is at UQ and only have 10 minutes of free time, the app will only recommend activity and places near UQ, not in the city) Due to the oncoming deadline before the showcase,  the team decided to code the main functionalities (e.g providing a personalised recommendation based on their interest, location, time) and mock all the other less essential features. (e.g exploring all possible recommendations available in the app, user/ social media login, register)
 
 #### Final Refinements
 
@@ -103,7 +103,7 @@ Drawing from all the feedback and research we gathered throughout the semester, 
     * Dialog popups 
     * Form validation
 
-## Roles
+# Roles
 
 **Kaira Wong**  |  @kaira-w
 
