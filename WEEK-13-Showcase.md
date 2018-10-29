@@ -25,6 +25,6 @@ Overall the exhibition went well, with visitors expressing positive opinions on 
 
 As a team, we were all responsible for pitching the concept and introducing visitors to what our problem space is, what our application hopes to achieve and then walking them through the application if they wished. 
 
-![](https://user-images.githubusercontent.com/30396172/47626620-d53dfa00-db77-11e8-9e2c-91ea5ab9cc1f.jpg)
+![](https://user-images.githubusercontent.com/30396172/47627292-e63c3a80-db7a-11e8-8087-5268d105ca18.jpg)
 ![](https://user-images.githubusercontent.com/30396172/47626622-d5d69080-db77-11e8-946e-77820315f17b.jpg)
 ![](https://user-images.githubusercontent.com/30396172/47626621-d5d69080-db77-11e8-95b4-b29abee73443.jpg)
