@@ -70,7 +70,7 @@ When the individual has some free time, they can use the app to be recommended a
 
 The main exhibition material is the informative poster where it describes every aspect of that application such as form of solution, problem space, target audience and working process. The design went through many iterations to come up with the final design. The informative poster design for “In The Moment" is a combination of information, data and visual elements. The colour scheme is not exactly the same as the logo design, however, it is the variation of those 2 main colours in the logo design. The poster design went through quite a few iterations in terms of visual layout design and constructing information. For more information about the poster design, please click the link below for more details. 
 
-Link: 
+Link: https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design
 
 ## Roles
 
