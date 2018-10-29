@@ -1,5 +1,7 @@
 # Poster & Additional Materials
-The main exhibition material is the informative poster where it describes every aspect of that application such as the form of the solution, problem space, target audience and working process. The informative poster design for “In The Moment" is a combination of information, data and visual elements. The colour scheme is not exactly the same as the logo design, however, it is the variation of those 2 main colours. The poster design went through several iterations in terms of visual layout design and constructing information. For more information about the poster design, please click the link below for more details. 
+The main exhibition material is the informative poster where it describes every aspect of that application such as the form of the solution, problem space, target audience and working process. The informative poster design for “In The Moment" is a combination of information, data and visual elements. The colour scheme was a variation of the two logo colors. The poster design went through several iterations in terms of visual layout design and constructing information.
+
+Please click the link below for more details on the poster.
 
 Link: https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design
 
@@ -22,9 +24,9 @@ These instructions are written for a UQ-based deployment, and covers the main st
 With a valid UQ account, In the Moment can be deployed through UQ cloud. 
 1. A web project zone will need to be set up ([follow these instructions](https://help.eait.uq.edu.au/smartos/)) 
 2. The source code needs to be transferred to the zone via FTP software like Filezilla. 
-3. Import the inthemoment.sql file to phpmyadmin dashboard on the UQ zone you had just set up. (Note please change the start.php to your phpmyadmin account)
+3. Import the inthemoment.sql file to phpmyadmin dashboard on the UQ zone. (Note please change the start.php to your phpmyadmin account)
 
-**Important app viewing instructions** - In the Moment is designed to be a mobile application and has not yet been optimised for PC viewing, for the best experience please view the app on mobile.
+**Important app viewing instructions** - In the Moment is designed to be a mobile application and not optimised for PC viewing. For the best experience please view the app on mobile.
 
 
 ### Walkthrough
@@ -46,13 +48,13 @@ These usage instructions are for the proof of concept prototype that is accessib
 
 9. Select activity categories - Select the activities you currently feel like doing
 
-10. Browse through provided options - the system will compile a pool of recommendations to present to the user in a card format. You will be able to swipe through these cards and select an activity that interests you.
+10. Browse through provided options - the system will compile a pool of recommendations to present to the user in a card format.  Swipe through these cards and select an activity that interests you.
 
 11. Viewing selected option - the user will be shown a card containing information for their selected activity. 
 
 12. Time tracker - The graph on the homepage will adjust the appropriate column to reflect the increased free time you have spent. 
 
-14. Account (Logout) - This page has a logout button at the bottom for users to log themselves out of the app. (Note: Once you had signed out, the app will not store details and you will have to set up your account again)
+14. Account (Logout) - Users are able to log themselves out of the app. (Note: Once you had signed out, the app will not store details and you will have to set up your account again)
 
 To read the full walkthrough of how to use In the Moment, please refer to the [walkthrough section in the readme.md page](https://github.com/deco3500-2018/BubbleTea...Mmm#using-the-application-walkthrough).
 
@@ -67,7 +69,7 @@ When the individual has some free time, they can use the app to be recommended a
 
 ### Initial Idea
 
-We started with an initial idea that embodied most of the functionalities, in particular, personalised event and lifestyle recommendation, as described in our proposal and research. The design was primarily inspired by other existing solutions, such as Eventbrite and Facebook Local. This initial idea is described in the project proposal document, which can be found [here](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
+We started with an initial idea that embodied the functionalities, in particular, personalised event and lifestyle recommendation, as described in our proposal and research. The design was primarily inspired by other existing solutions, such as Eventbrite and Facebook Local. This initial idea is described in the project proposal document, which can be found [here](https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/Proposal)
 ![](https://i.imgur.com/WssceYf.png)
 
 ### Evolution of Idea
@@ -84,23 +86,23 @@ After a rough design of the app, the team conducted a face-to-face user research
 
 #### Week 9 Stand-up
 
-The team received valuable feedback from the stand-ups. The design of the app didn't feel unique or introduce any new features aside from personalised recommendations. With existing solutions already providing these features, our app needed to be more distinct. From this, the design had undergone a major change in shifting from creating an event/ lifestyle search application to focus more on personalised, “in the moment” lifestyle recommendations. (i.e. pushing recommendation based how much free time you have currently). This led to giving recommendations based on your time rather than just your interests. 
+The team received valuable feedback from the stand-ups. The design of the app didn't feel unique or introduce any new features aside from personalised recommendations. With existing solutions already providing these features, our app needed to be more distinct. From this, the design had undergone a major change in shifting from creating an event/ lifestyle search application to focus more on personalised lifestyle recommendations. (i.e. pushing recommendation based how much free time you have currently). This led to giving recommendations based on your time rather than just your interests. 
 
 ![](https://i.imgur.com/gMZFuks.png)
 ![](https://i.imgur.com/Ssp6tLR.png)
 
 #### Week 11 Stand-up
 
-The main feedback received from the stand-up was that the new direction we are going for is interesting but can be further improved. Two important issues that the tutors had raised was how does social and mobile fits into our current design? Is there enough time (2 weeks) to finish all the functionalities that we proposed? Our solution was to consider how much free time user currently have while incorporating the user location. Is it possible for them to travel or complete the activity based on their free time? (e.g the user is at UQ and has 10 minutes of free time, the app will only recommend activities and places near UQ) Due to the close deadline, the team decided to code the main functionalities (e.g providing  personalised recommendation based on their interest, location, time) and mocked other less essential features. (e.g exploring all possible recommendations available in the app, user/ social media login, register)
+The new direction we are heading is interesting but can be further improved. Two important issues were raised. How does social and mobile fits into our current design? Is there enough time (2 weeks) to finish all the functionalities that we proposed? Our solution was to consider how much free time user currently had while incorporating the user location. Is it possible for them to travel and complete the activity based on their free time? (e.g the user is at UQ and has 10 minutes of free time, the app will only recommend activities and places near UQ) Due to the close deadline, the team decided to code the main functionalities (e.g providing personalised recommendation based on their interest, location, time) and mocked other less essential features. (e.g exploring all possible recommendations available in the app, user/ social media login, register)
 
 #### Final Refinements
 
 Drawing from all the feedback and research we gathered, our final refinement of In the Moment included:
 * Focused on ‘flat design’ UI - this is due to the time limitation and the difficulty of sourcing high-quality open-license images without watermarks.
 * Input name to use the app - the simplest way to register an account. Also due to the limitation of Facebook API, unable to retrieve user interest unless the project has been approved by Facebook.  This ensures that the app is still personalised, having targeted message such as “Welcome [name]”, “Hi [name]” etc.
-* The addition of personas to quickly gather the interests of the user. This was an easier way of retrieving user data rather than the tedious process of selecting all of their possible interests. 
+* The addition of personas to quickly gather the interests of the user. This was an easier way of retrieving user data rather than the process of selecting all possible interests. 
 * Start button to begin the recommendation process - this gives users a very clear starting point and let them know exactly when the process begins. This allows the system to only provide options they are interested in. 
-* Breaking the recommendation process down a few specific steps - this makes it easier for users to follow and understand the process. By breaking the process down into steps such as ‘inputting time’, ‘select activity categories’ etc, the system can then allow the user to ‘go back’ and change their inputs. By allowing users to perform ‘undo’, the system is more user-friendly as it is able to adapt to the user’s decision changes. 
+* Small and simple steps - this makes it easier for users to follow and understand the process. By breaking the process down into steps such as ‘inputting time’, ‘select activity categories’ etc, the system can then allow the user to ‘go back’ and change their inputs. 
 * Added/ mocked pages such as the ‘Account’ and ‘Explore’ page - allows users to navigate through various sections of the app. Despite not been mostly functionality, it still gives them a sense of how the page will look and interact.
 * Refinement of minor elements and functionality to support main functions and error preventions such as:
     * Error messages
@@ -115,7 +117,7 @@ Drawing from all the feedback and research we gathered, our final refinement of 
 
 _Project manager, UX researcher, primary front-end dev_
 
-As the primary front-end developer, I was responsible for building the front-end of In the Moment. As the project manager, i was also responsible for overseeing the project as a whole to make sure that things are running smoothly for the team and deliverables are handled appropriately. As a UX researcher, I was responsible for approaching our target audience and working with them to learn more about workaholism and what it means for them in their day to day life. Documentation of design iterations, user research and general work progress was also part of my duties in the team. 
+As the primary front-end developer, I was responsible for building the front-end of In the Moment. As the project manager, i was also responsible for overseeing the project as a whole to make sure that things are running smoothly for the team and deliverables are handled appropriately. As a UX researcher, I was responsible for approaching our target audience and  learning more about workaholism and what it means for them in their day to day life. Documentation of design iterations, user research and general work progress was also part of my duties in the team. 
 
 
 **Tina Yao**  |  @TingYao3
@@ -129,7 +131,7 @@ As the primary backend dev, I was mainly responsible for researching and buildin
 
 _Backend dev, database_ 
 
-As the backend database developer, I was responsible for building the entries in the database. This included building various personas, events and recommendations. My job was to ensure that the user would always get various sets of recommendations depending on their interest/category selection. I researched into specific details of each recommendation and populated the database with appropriate data. Rigorous testing was involved in ensuring that the database was outputting a wide selection of recommendations. 
+As the backend database developer, I was responsible for building the entries in the database. This included building various personas, events and recommendations. My job was to ensure that the user would always get various sets of recommendations depending on their interest/category selection. I researched into details of each recommendation and populated the database with appropriate data. Rigorous testing was involved in ensuring that the database was outputting a wide selection of recommendations. 
 
 **Florence Pham**  |  @Hoapham97 
 
