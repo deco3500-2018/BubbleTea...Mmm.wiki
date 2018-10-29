@@ -18,8 +18,7 @@ Login page and the giving recommendation pages.
 
 # Feedback from course staff: 
 Concerns about whether we could finish on time because there are only 2 weeks left until the demonstration day 
-Agreed with our new idea to focus on more personalisation for giving recommendations 
+Agreed with our new idea to focus on more personalisation for giving recommendations. 
 
 # Reflection:
-Our team needs to focus on developing the application now and take the data from user testing into consideration and adjust it.  
-We still need to refine the personalisation elements in the app as it is quite generic at the moment. 
+Our team needs to focus on developing the application now and take the data from user testing into consideration and adjust it. We need to consider to mock-up parts of the application as it is impossible to achieve and fully implement everything we had planned just under two weeks.  
