@@ -17,3 +17,5 @@ During the showcase, users often tried inputting values less than 10 minutes. Ho
 **4. Find a better way of showing "no recommendations found"**
 
 Currently, when no recommendations are found, the screen just simply shows a message saying that there are no recommendations. Users were often confused at this point as they did not know how to progress. Perhaps asking the user to select more categories or recommend them an activity that is out of their interest. This would be a better way to handle the problem. 
+
+## Reflection
