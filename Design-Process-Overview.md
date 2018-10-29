@@ -1,5 +1,10 @@
 ## Poster & Additional Materials
+The main exhibition material is the informative poster where it describes every aspect of that application such as form of solution, problem space, target audience and working process. The design went through many iterations to come up with the final design. The informative poster design for “In The Moment" is a combination of information, data and visual elements. The colour scheme is not exactly the same as the logo design, however, it is the variation of those 2 main colours in the logo design. The poster design went through quite a few iterations in terms of visual layout design and constructing information. For more information about the poster design, please click the link below for more details. 
+
+Link: https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design
+
 ### Poster
+
 ![](https://i.imgur.com/SmgMp6P.png )
 
 ### Brochure
@@ -98,12 +103,6 @@ Drawing from all the feedback and research we gathered throughout the semester, 
     * Dialog popups 
     * Form validation
 
-## Poster Design
-
-The main exhibition material is the informative poster where it describes every aspect of that application such as form of solution, problem space, target audience and working process. The design went through many iterations to come up with the final design. The informative poster design for “In The Moment" is a combination of information, data and visual elements. The colour scheme is not exactly the same as the logo design, however, it is the variation of those 2 main colours in the logo design. The poster design went through quite a few iterations in terms of visual layout design and constructing information. For more information about the poster design, please click the link below for more details. 
-
-Link: https://github.com/deco3500-2018/BubbleTea...Mmm/wiki/WEEK-13-Design
-
 ## Roles
 
 **Kaira Wong**  |  @kaira-w
@@ -122,7 +121,7 @@ As the primary backend dev, I was mainly responsible for researching  and buildi
 
 **Damian Leung**  |  @Damian-L
 
-_Backend dev, database _ 
+_Backend dev, database_ 
 
 As the backend database developer, i was primarily responsible for building the entries in the database. This included building various personas, events and recommendations. My job was to ensure that the user would always get various sets of recommendations depending on their interest/category selection. I researched into specific details of each recommendation and populated the database with appropriate data. Rigorous testing was involved in ensuring that the database was outputting a wide selection of recommendations. 
 
