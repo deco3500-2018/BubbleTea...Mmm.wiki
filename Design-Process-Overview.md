@@ -94,4 +94,4 @@ _Backend dev, database _
 
 _UI and graphics designer_
 
-As an UI designer, for the first half of the project, I was primarily responsible for creating wireframes and initial layout structure of the concept. Also in charge of conducting UI research on how to align and design the composition of different elements. For the next half of the project, was mainly responsible for creating prohibition materials for the demonstration such as posters and brochures. 
+As an UI designer, for the first half of the project, I was primarily responsible for creating wireframes and initial layout structure of the concept. Also in charge of conducting UI research on how to align and design the composition of different elements. For the next half of the project, was mainly responsible for creating exhibition materials for the demonstration such as posters and brochures. 
