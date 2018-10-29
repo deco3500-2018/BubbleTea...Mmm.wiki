@@ -42,13 +42,6 @@ The database had a list of criteria it needed to fulfill:
 
 The database needed to be populated enough so that each criteria was met. Each recommendation needed to have appropriate time range, travel time and location. This led to a lot of research being done to ensure that each recommendation was correct to get the simulated experience for the user. Multiple revisions of the database was needed to ensure that all criteria was met. 
 
-## Specific activity information + map
-In order to ensure In the Moment has both place and activity recommendation, there is two main type of recommendation page to display it.
-
-![](https://i.imgur.com/isJ4kTK.png)
-
-Both display detail of the recommendation retrieved from the database:
-- For places: Retrieve the latitude and longitude of the place, display it on a map (using google map API) with the rough direction on how to get to it from user's current location. (Hard coded the start location at UQ and uses google's direction service)
 
 ## Use of ajax than form
 Originally, the user's interest is posted from the selection page to the next page and then store it within the session. However, the issue with that particular approach is that the form has to be resubmitted if the user goes back to the previous selection page. In order to avoid this from appearing, Ajax is used as a replacement, when the user submits their input, send the value to ajax to another PHP page that only deals with the storage of the input to the session.
