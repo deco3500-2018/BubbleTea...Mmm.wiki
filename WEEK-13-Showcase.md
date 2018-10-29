@@ -21,10 +21,13 @@ Currently, when no recommendations are found, the screen just simply shows a mes
 ## Reflection
 Overall the exhibition went well, with visitors expressing positive opinions on the prototype that was shown to them. The bright and colourful UI was praised for adding a welcoming and open feel to the application. The set up for the exhibition mainly involved the team trying to set the table up to resemble the workspace of a workaholic, with papers, notebooks and post it notes strewn around in a slightly haphazard manner. 
 
-3 phones were prepared, 2 iOS and 1 Android, so that multiple users could come around the try the app. Having a mix of iOS and Android phones meant that the differences in how the app is rendered across platforms could be seen. 
+3 phones were prepared, 2 iOS and 1 Android, so that multiple users could come around the try the app. Having a mix of iOS and Android phones meant that the differences in how the app is rendered across platforms could be seen. Throughout the showcase, no major bugs had occurred during the demon, aside from a few users didn't get any recommendation after inputting their responses. 
 
 As a team, we were all responsible for pitching the concept and introducing visitors to what our problem space is, what our application hopes to achieve and then walking them through the application if they wished. 
 
 ![](https://user-images.githubusercontent.com/30396172/47627292-e63c3a80-db7a-11e8-8087-5268d105ca18.jpg)
 ![](https://user-images.githubusercontent.com/30396172/47626622-d5d69080-db77-11e8-946e-77820315f17b.jpg)
 ![](https://user-images.githubusercontent.com/30396172/47626621-d5d69080-db77-11e8-95b4-b29abee73443.jpg)
+
+## Improvement
+However, there is still many aspects of the showcase that can be further improved. Firstly, the poster did a great job of introducing the project and the design process; however, one common question that many visitors asked about the project is **our possible future direction**. Rather than explaining it again and again, an additional bochure or a poster could be included to describe the future direction 'In the Moment'. Secondly, despite we set up the showcase table like a messy office desk, many users didn't seem to notice that we purposely tried to emulate the workaholic desk vibe. Furthermore, due to the messy desk, a lot of people didn't realise there is a user guide in front of them as they assumed it was apart of the props. However, if the table is less messy, i.e. empty the space in the middle, it might helped user to see the user guide more easily and clearly. 
